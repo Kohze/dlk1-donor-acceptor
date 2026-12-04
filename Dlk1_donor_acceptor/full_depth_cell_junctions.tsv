@@ -1,0 +1,11 @@
+run	gsm	preparation	fragments	conflicting_fragments	D_042	D_045	D	D2	C_042	C_045	C	C2
+SRR4412696	GSM2340501	E11.5, biological replicate 1	3471441	0	0	0	0	0	0	0	1	0
+SRR4412760	GSM2340565	E12.5, biological replicate 1	4189784	0	0	0	0	0	0	1	0	2
+SRR4412703	GSM2340508	E12.5, biological replicate 2	3040771	0	0	0	0	0	0	0	0	0
+SRR4412828	GSM2340633	E13.5, biological replicate 1	4647563	0	0	0	0	0	0	0	0	0
+SRR4412963	GSM2340776	E14.5, biological replicate 1	4543991	0	0	0	0	0	0	1	1	3
+SRR4412876	GSM2340681	E14.5, biological replicate 2	1454431	0	0	0	0	0	0	0	0	2
+SRR4413015	GSM2340828	E16.5, biological replicate 1	6298581	0	0	0	0	0	0	0	0	2
+SRR4412969	GSM2340782	E16.5, biological replicate 2	2120415	0	0	0	0	0	0	0	0	0
+SRR4413074	GSM2340887	E18.5, biological replicate 1	3464355	0	0	0	0	0	0	0	0	0
+SRR4413050	GSM2340863	E18.5, biological replicate 2	2332217	0	0	0	0	0	0	1	0	0

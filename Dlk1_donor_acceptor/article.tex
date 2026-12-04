@@ -1,0 +1,84 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{fontspec,graphicx,placeins,amsmath}
+\setmainfont{Times New Roman}
+\usepackage[super,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\providecommand{\doi}[1]{\href{https://doi.org/#1}{doi #1}}
+\title{The upstream \emph{Dlk1} splice donor preferentially pairs with distal acceptors in fetal mouse liver RNA}
+\author{Robin Gounder \and Samuel Schmidt}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+During RNA splicing, the choice of a donor and an acceptor determines which sequence is removed. A pairing preference in tissue RNA can arise when different cell types use different sites. We asked whether donor and acceptor choice remain associated within individual cells of the developing mouse liver. At \emph{Dlk1}, two donors can each join four acceptors arranged in two pairs, allowing us to distinguish the choice between pairs from the choice of a site within a pair. In all 48 fetal liver libraries with sufficient coverage across three collections, the upstream donor more frequently joined the farther pair. Median differences between donors ranged from 17.5 to 28.4 percentage points across collections. Within 65 informative DLK-positive cells, the upstream donor had 3.81 times the odds of joining the farther pair compared with the downstream donor (95\% confidence interval 1.79--9.34). Among reads reaching that pair, the estimate for choosing its last acceptor was less precise (odds ratio 1.13, 95\% confidence interval 0.55--2.51). Requiring both donors to reach the pair also favored the rarer upstream donor in simulations with randomized donor labels. An independent liver series reproduced the preference from E12.5 through E17.5. The two donors had nearly equal shares in its single E18.5 library. Thus, donor identity helps predict which acceptor pair appears in mature \emph{Dlk1} RNA within fetal liver cells. The respective contributions of splice-site recognition and RNA survival remain unresolved.
+\end{abstract}
+\section{Introduction}
+Sequencing of mouse Pref-1 cDNAs established that alternative in-frame deletions produce several forms of \emph{Dlk1} RNA.\cite{ref9d8effc7271c} Two splice donors, D and C, lie 60 nucleotides apart and can each join the same four acceptors. The nearer pair spans three nucleotides and the farther pair spans six. This arrangement allows two questions to be asked of the same junction reads. Are junctions from the upstream D donor more likely to reach the farther pair? Among RNAs that reach that pair, does donor identity also predict which of its two sites was used? Experiments at other loci show that a donor sequence can influence the relative use of closely spaced acceptors.\cite{hujova}
+
+Fetal liver is a demanding setting for this comparison. The proportions of hepatoblasts, hepatocytes and haematopoietic cells change during development. A tissue-level association can arise if cell populations differ in both donor usage and acceptor usage, even when the choices are independent within each cell. Studies of embryonic splice products and of DLK1 in fetal tissues and stem-cell niches provide a biological context for asking which products accumulate in particular cell populations.\cite{refe14c50c80227,refbcda8d4527c8,ref302eac2ed1cc,ref3f7230d2046b}
+
+We counted all eight donor--acceptor junctions in developmental liver series and compared the two donors within individually sorted DLK-positive cells. The six-base comparison requires a farther-pair read at each donor. Because D reads are scarce, this requirement can itself change the apparent difference between donors. We therefore repeated cell selection after randomizing donor labels within each cell. Independent developmental libraries and long reads provided additional tests of the pairing pattern. Together these comparisons ask which associations persist in mature RNA, how they vary across sampled ages and how much the rarer donor contributes to the tissue-level splice profile.
+
+\section{Results}
+\subsection{The D donor preferentially joins the farther pair}
+We compared the same eight junctions in ENCODE fetal liver, the Cardoso-Moreira organ series and sorted DLK-positive liver populations.\cite{refb3bd3dc9ff24,refe9a865eb4fac,refyang2017hep} Among libraries with at least 20 informative reads per donor, the median D-minus-C difference in use of the farther pair was 17.5 percentage points in ENCODE ($n=14$), 28.4 in the organ series ($n=18$) and 18.5 after sorting ($n=16$). All 48 differences were positive. In 47 libraries the between-pair component contributed more to the donor contrast at the last acceptor than the choice within the farther pair.
+The two donors and four acceptors are shown in Figure~\ref{fig:evidence}a. The larger between-pair contribution in 47 libraries also held when comparing the absolute magnitude of the two components (Figure~\ref{fig:evidence}b).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{acceptor_evidence.pdf}
+\caption{\textbf{Two scales of acceptor choice at mouse Dlk1.} (a) Solid arcs start at donor D (109459833) and dashed arcs at donor C (109459893). Acceptor labels give the last three digits of the mm10 chromosome 12 intron-end coordinates 109460042, 109460045, 109460111 and 109460117. Coordinates are one-based and inclusive. Spacing is schematic. (b) Contributions to the difference between donors in the use of the last acceptor. Each point represents a liver library; the diagonal denotes equal contributions. Above it, the difference in reaching the farther pair contributes more to the last-acceptor contrast than the difference within that pair. (c) Pre-capture Oxford Nanopore and PacBio reads from one embryonic liver preparation. Labels give farther-pair reads over all eight-route reads for the indicated donor. The stricter estimate requires an exact 40-base junction sequence in addition to the aligned gap.}\label{fig:evidence}
+\end{figure}
+\FloatBarrier
+\subsection{The association persists within sorted cells}
+Cell composition could yield a donor contrast if distinct cell populations used different routes. In 65 informative cells from GSE90047, eight D-donor reads joined the nearer pair, compared with 22.1 expected under equal odds conditional on each cell's margins. Restricting the analysis to 51 cells with one D read yielded an odds ratio of 2.75 (95\% interval 1.19--7.40) for joining the farther pair. The six-base comparison within that pair was less precise (Figure~\ref{fig:pair}). Both estimates use the same cell collection and address different outcomes.
+The two intervals describe different outcomes measured in overlapping cells. We therefore also compared their effect sizes directly. Using the same 251 cells for both estimates and resampling cells jointly within each developmental stage gave a ratio of Mantel--Haenszel odds ratios of 3.35 (95\% percentile interval 1.16--11.02). Omitting each of the seven stages informative for either contrast in turn gave ratios from 2.32 to 4.70. The result favors a larger donor contrast for pair usage on the odds scale, with appreciable uncertainty in its size. Cell resampling describes variation in this collection and cannot substitute for replication across liver preparations.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{donor_acceptor_pairs.pdf}
+\caption{\textbf{Donor-associated acceptor usage in fetal liver.} (a) Each point represents one eligible library. The vertical axis gives the percentage of D-donor reads joining the farther pair minus the corresponding percentage of C-donor reads. Bars mark cohort medians. (b) Points and horizontal lines give within-cell conditional odds ratios and exact 95\% intervals. The first two estimates compare reaching the farther pair for D versus C. The third compares use of the downstream acceptor among reads already reaching that pair. Row labels give the numbers of informative cells in each test. The dotted line marks equal odds.}\label{fig:pair}
+\end{figure}
+\input{selection_results}
+\input{external_results}
+\input{raw_validation}
+\input{geometry_results}
+
+\subsection{Donor abundance limits the contribution to developmental change}
+Of 74 fetal liver libraries in these three cohorts, 43 met the depth criterion for both donors. The Cardoso-Moreira series sampled every day from E10.5 through E18.5, but none of the twelve libraries from E16.5 through E18.5 met the D-donor cutoff. These late stages therefore provide no estimate of the donor contrast in this series. Among the four routes reaching the farther pair, D-donor reads comprised a median of 6.2\%, 10.4\% and 7.2\% across the eligible ENCODE, organ-series and sorted libraries, respectively. Across seven eligible one-day intervals in sorted liver, the changing D-donor fraction contributed between $-0.10$ and $+0.20$ percentage points to the daily change in the four-route downstream-acceptor share. An association on RNA molecules can therefore persist while contributing little to the aggregate developmental trajectory (Figure~\ref{fig:mixture}).
+\FloatBarrier
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{developmental_mixture.pdf}
+\caption{\textbf{Donor-specific use of the last acceptor across fetal liver development.} (a) Each point represents a library with at least 20 informative reads at each donor within the farther acceptor pair. The contrast is $100[D2/(D+D2)-C2/(C+C2)]$. Lines join means at consecutive eligible stages within each series. Open diamonds denote individual C57BL/6J ENCODE libraries at E14, E14.5 and E18. (b) Each point shows the same library's donor contrast and the difference between its four-route downstream-acceptor share and its C-donor downstream-acceptor share, both in percentage points (pp). The dashed line shows the expected relationship when 10\% of farther-pair reads use donor D. Symbols and colors follow panel a. (c) Each cell gives the number of libraries passing both donor cutoffs over the number assayed. A dash indicates an unsampled stage. A zero numerator indicates that all libraries at that stage had insufficient depth.}\label{fig:mixture}
+\end{figure}
+\FloatBarrier
+\section{Discussion}
+\input{pairing_model}
+The strongest evidence concerns donor-associated choice between two acceptor pairs in mature RNA. Sorting and conditioning on individual cells reduce the scope for a mixture of cell types to explain the entire association. The single-cell measurements come from one collection of amplified RNA. Both preferential survival of particular products and route-dependent capture remain plausible. The six-base comparison allows effects in either direction and warrants further measurement.
+
+\input{biological_interpretation}
+\section{Methods}
+We counted exact donor--acceptor combinations at two donors and four acceptors in the mouse reference assembly mm10. The nearer acceptors are three bases apart and the farther acceptors are six bases apart. For each donor, the farther-pair fraction is the number of reads joining either farther acceptor divided by the total across all four. Population contrasts compare these fractions within each library. The four-route analysis restricts its denominator to reads reaching the farther pair. For the cell analysis, we conditioned on both donor and acceptor-category margins separately within each informative cell and estimated a common odds ratio and exact conditional interval. Cells, libraries and developmental intervals are distinct units of analysis.
+
+\input{assay_methods}
+\subsection{External developmental atlas and coverage screens}
+For GSE132034 we selected all seven prenatal stage-labelled libraries from SRP200024 before inspecting junction counts. The two LIV2-positive replicates in SRP145005 were identified by their source annotations and SRA accessions (SRR7135017 and SRR7135018). We matched exact positive-strand donor and acceptor coordinates to recount3 regions and mapped matrix columns to SRA runs by rail identifier. We checked the dimensions and entry count of each sparse matrix against its index. All detected junction reads contribute to each appropriate denominator. A 95\% Newcombe interval combines Wilson intervals for the two donor-specific proportions. It describes sampling of reads conditional on each library; all inference about age is limited by the single RNA library per age in the atlas.
+
+For GSE87795 we joined the deposited cell titles to the ENA run manifest and excluded the 31 postnatal cells. We screened the first 32,768 available complete first-mate reads per prenatal cell. In an overlapping depth analysis we ranked cells by $\log(1+\mathrm{Alb\ FPKM})+\log(1+\mathrm{Afp\ FPKM})$ separately in each of ten stage and replicate preparations. We selected the four highest-scoring cells per preparation, resolving ties by GEO accession, and screened up to 524,288 complete reads per cell. Both screens used the same eight diagnostic 40-base words, in either orientation, and required Phred quality of at least 20 at every base of the word. Each read contributed at most one vote. The read prefixes are fixed portions of the deposited files, with no assumption that their order is random. The two sets of reads overlap, and the sample-preparation labels include material pooled at collection. We report yield for these screens separately from the cell-conditional test in GSE90047.
+
+\section*{Data and code availability}
+The primary inputs are the ENCODE fetal tissue collection, the Cardoso-Moreira developmental organ series, sorted fetal liver GSE90047, and the deposited embryonic liver capture long-read alignments. Independent datasets include GSE132034, GSE87795, GSE142226 and SRP145005. The accompanying source package provides the sample accessions, eight-route count tables, conditional estimates, source sequences and plotting scripts. It also contains per-stage contrasts, interval calculations and per-read classifications for the embryonic liver long reads.
+
+\section*{Limitations of inference}
+The sequencing units range from amplified single cells to whole-tissue libraries. A stage represented by one library gives no estimate of between-animal variability at that age. The same-preparation long reads verify junction combinations on cDNA but do not phase a parental allele or quantify a membrane protein. Consequently, the association constrains models of mature RNA composition. A causal claim about initial splice-site recognition requires a measurement or perturbation that separates production of these junctions from their differential survival.
+
+\section*{Computational assistance}
+OpenAI Codex assisted with analysis design, implementation, literature retrieval, interpretation and drafting.
+
+\section*{Related analyses}
+The two \emph{Dlk1} manuscripts share public fetal RNA resources. The companion analysis benchmarks estimated C/C2 abundance against diagnostic junctions and tests transcript-end assumptions. Here the unit of analysis is a junction spanning both a donor and an acceptor, which identifies their joint usage without assigning a full-length isoform.
+\enlargethispage{3\baselineskip}
+\small
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}
+

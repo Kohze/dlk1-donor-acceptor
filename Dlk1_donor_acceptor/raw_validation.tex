@@ -1,0 +1,31 @@
+\subsection{Complete FASTQ checks in whole liver and selected cells}
+
+We screened the complete single-end FASTQs from all six wild-type whole fetal liver libraries in GSE142226 (137,788,876 reads, E14.5).\cite{eto2} The sequence rule recovered 59 D-donor and 262 C-donor reads. Of these, 58 D and 176 C reads reached the farther pair. Only 1 of 6 libraries reached the original twenty-read minimum at both donors. Conditioning on the margins of 6 informative strata gave a common D-versus-C farther-pair odds ratio of 28.53 (exact 95\% interval 4.71 to 1170.10). This interval quantifies read sampling within the observed libraries.
+
+The farther-pair difference was positive in each library. In the qualifying library (SRR10721666) it was 30.48 percentage points (26/26 at D and 73/105 at C). As a sensitivity analysis, twelve exact high-quality bases per side recovered 118 D-donor reads. The difference was positive in 6 of 6 libraries. The number reaching the same depth threshold was 1. The eight shorter junction words had no exact match in continuous mm10 DNA or annotated RNA of a different M21 gene. An independent implementation reproduced every twenty-base-anchor count.
+
+To check whether prefix sampling accounted for sparse recovery in GSE87795, we separately selected the cell with the highest deposited Dlk1 gene-level FPKM in each of the ten fetal preparations, before screening its complete paired-end files. Across 35,563,549 read pairs, 0 fragments supported donor D and 14 supported donor C. Each fragment counted once even if both mates identified its junction. The coverage was insufficient to estimate a within-cell odds ratio. Selection enriched for Dlk1 expression and cannot estimate how frequently the association occurs among unselected liver cells. Table~\ref{tab:complete} reports all six libraries and ten cells.
+
+\begin{table}[htbp]\centering\small
+\caption{\textbf{Full-file coverage of the eight frozen junctions.} Numerators count farther-pair fragments; denominators count all four acceptors at the indicated donor. The last column reports the percentage-point contrast only for units reaching twenty fragments per donor. E14.5 whole-liver samples are bulk libraries. Each single-cell row identifies a preparation by stage and replicate and contains one cell selected by total Dlk1 expression.}\label{tab:complete}
+\begin{tabular}{llllr}
+\hline
+Material & Library or preparation & D farther/total & C farther/total & Difference \\
+\hline
+Whole liver & fetal liver wt-1 & 26/26 & 73/105 & +30.5 \\
+Whole liver & fetal liver wt-2 & 6/7 & 19/32 & --- \\
+Whole liver & fetal liver wt-3 & 10/10 & 32/39 & --- \\
+Whole liver & fetal liver wt-4 & 6/6 & 24/35 & --- \\
+Whole liver & fetal liver wt-5 & 6/6 & 20/31 & --- \\
+Whole liver & fetal liver wt-6 & 4/4 & 8/20 & --- \\
+Single cell & E11.5 rep. 1 & 0/0 & 1/1 & --- \\
+Single cell & E12.5 rep. 1 & 0/0 & 2/3 & --- \\
+Single cell & E12.5 rep. 2 & 0/0 & 0/0 & --- \\
+Single cell & E13.5 rep. 1 & 0/0 & 0/0 & --- \\
+Single cell & E14.5 rep. 1 & 0/0 & 4/5 & --- \\
+Single cell & E14.5 rep. 2 & 0/0 & 2/2 & --- \\
+Single cell & E16.5 rep. 1 & 0/0 & 2/2 & --- \\
+Single cell & E16.5 rep. 2 & 0/0 & 0/0 & --- \\
+Single cell & E18.5 rep. 1 & 0/0 & 0/0 & --- \\
+Single cell & E18.5 rep. 2 & 0/0 & 0/1 & --- \\
+\hline\end{tabular}\end{table}
