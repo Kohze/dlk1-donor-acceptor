@@ -6,16 +6,18 @@ import re
 import unicodedata
 import requests
 import pandas as pd
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 root = Path(__file__).resolve().parent
 def normalized(title):
     plain = html.unescape(re.sub(r"<[^>]+>", "", title)).lower()
     return re.sub("[^a-z0-9]", "", unicodedata.normalize("NFKD", plain))
 
-def lookup(records):
+def lookup(records, session):
     params = {"filter": ",".join("doi:"+doi for _,doi,_ in records),
               "select":"DOI,title", "rows":len(records)}
-    response = requests.get("https://api.crossref.org/works", params=params, timeout=30)
+    response = session.get("https://api.crossref.org/works", params=params, timeout=30)
     response.raise_for_status()
     titles = {r["DOI"].lower():r["title"][0] for r in response.json()["message"]["items"]}
     for key, doi, title in records:
@@ -35,7 +37,12 @@ if __name__ == "__main__":
         doi = re.search(r'doi\s*=\s*\{(.*?)\}',entry,re.I)[1]
         title = re.search(r'title\s*=\s*\{+([^\n]*?)\}+\s*,',entry,re.I)[1].rstrip("}, ")
         records.append((key,doi,title))
-    checked = [row for i in range(0,len(records),12) for row in lookup(records[i:i+12])]
+    records.sort(key=lambda item: item[1])
+    retry = Retry(total=4, backoff_factor=2, status_forcelist=(429, 502, 503, 504))
+    with requests.Session() as session:
+        session.mount("https://", HTTPAdapter(max_retries=retry))
+        checked = [row for i in range(0, len(records), 10)
+                   for row in lookup(records[i:i+10], session)]
     result = pd.DataFrame(checked,columns=["key","doi","cited_title","registered_title","similarity"])
     assert len(result)==len(keys)-1 and result.doi.str.lower().is_unique
     result.to_csv(root/"reference_title_audit.tsv",sep="\t",index=False)

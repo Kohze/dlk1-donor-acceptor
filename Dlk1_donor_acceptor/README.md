@@ -6,6 +6,13 @@ Robin Gounder and Samuel Schmidt. Build the manuscript with `python build.py` fr
 
 ## Evidence and reproduction
 
+The Methods subsection “Sorting-gate sensitivity, ribosome footprints and donor scores” documents three additional analyses.
+
+- Run [verify_expanded_gates.py](source_data/verify_expanded_gates.py) with Python to reproduce the conditional odds ratios and exact intervals in untreated DLK-positive cells, EpCAM-positive cells and the two gates combined.
+- The [four-library count table](source_data/fetal_junction_footprint_counts.tsv) identifies the paired RNA and ribosome-footprint runs in GSE94982. The [footprint insert table](source_data/fetal_junction_footprint_inserts.tsv) gives each distinct junction-specific insert per footprint library, its start on the corresponding spliced coding sequence and the number of reads. To repeat the scan on an original ENA FASTQ, run `python source_data/verify_junction_footprints.py PATH/ACCESSION.fastq.gz`. The scanner uses the [mouse A coding sequence](source_data/dlk1_mouse_A_cds.fa) to reconstruct the comparison splice forms.
+- To check exact matches in both orientations for all 26 distinct footprint inserts, install `pyahocorasick` and run `python source_data/verify_footprint_specificity.py gencode.vM21.transcripts.fa.gz GRCm38.primary_assembly.genome.fa.gz` with the [GENCODE M21 FASTAs](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M21/). The [specificity verifier](source_data/verify_footprint_specificity.py) checks annotated transcript genes and uninterrupted genomic matches.
+- The [donor-score table](source_data/fetal_donor_score_inputs.tsv) gives the mouse reference and both synonymous variants, their nine-base sequences, seven-base matrix keys, matrix weights and predicted scores. All three retain GT at donor positions +1 and +2. For these sequences, the score in bits is `log2(matrix_weight * 0.9896 * 0.9884 / (0.23 * 0.27))`. We used the [MaxEntScan donor matrix distributed by maxentpy](https://raw.githubusercontent.com/kepbod/maxentpy/master/maxentpy/data/score5_matrix.txt), SHA-256 `c64fa6aea3d8b71d6af69f5e3ece8f84de06f5450f6d4ba482fbbff6afcf8b5b`.
+
 | Question | Data and calculation |
 |---|---|
 | Does donor use predict the acceptor pair? | The eight-route counts for 48 eligible liver libraries in the expanded catalog are in [source_data/fetal_donor_acceptor_pairs.tsv](source_data/fetal_donor_acceptor_pairs.tsv). The accompanying Python analysis reconstructs them from the ENCODE, organ-series and sorted-liver tables. |

@@ -1,12 +1,35 @@
 """Verify headline manuscript claims, displayed figure files and reference destinations."""
 from pathlib import Path
 import re
+import subprocess
+import sys
 import numpy as np
 import pandas as pd
 import pymupdf
 
 root=Path(__file__).resolve().parent
 source=root/"source_data"
+subprocess.run([sys.executable, str(source / "verify_expanded_gates.py")], check=True)
+inserts = pd.read_table(source / "fetal_junction_footprint_inserts.tsv")
+counts = pd.read_table(source / "fetal_junction_footprint_counts.tsv")
+footprint_counts = counts.query("type == 'footprint'").set_index("run")[["C2", "D2"]]
+observed_counts = inserts.pivot_table(index="run", columns="junction", values="read_count", aggfunc="sum")
+pd.testing.assert_frame_equal(observed_counts, footprint_counts, check_names=False)
+cds = "".join((source / "dlk1_mouse_A_cds.fa").read_text().splitlines()[1:])
+for hit in inserts.itertuples():
+    donor = {"C2": 690, "D2": 630}[hit.junction]
+    product = cds[:donor] + cds[915:]
+    start = hit.cds_start_0based
+    assert start + 8 <= donor <= start + hit.length_nt - 8
+    assert product[start:start + hit.length_nt] == hit.coding_orientation_insert
+d2 = inserts.query("junction == 'D2'")
+assert set(d2.length_nt) == {29}
+assert all({615,618} <= set(group.cds_start_0based) for _, group in d2.groupby("run"))
+scores = pd.read_table(source / "fetal_donor_score_inputs.tsv")
+assert list(scores.donor_9mer) == [cds[627:636], cds[627:632] + "T" + cds[633:636], cds[627:635] + "T"]
+assert all(scores.matrix_key == scores.donor_9mer.str[:3] + scores.donor_9mer.str[5:])
+assert np.allclose(scores.score_bits, np.log2(scores.matrix_weight * .9896 * .9884 / (.23 * .27)))
+assert list(scores.score_bits.round(2)) == [8.69, 1.83, 10.90]
 data=pd.read_table(source/"fetal_donor_acceptor_pairs.tsv")
 assert data.groupby("cohort").size().to_dict()=={"ENCODE":14,"Cardoso-Moreira":18,"sorted":16}
 far_c=data.C+data.C2
@@ -17,6 +40,14 @@ p_c=share(far_c,data.C_042+data.C_045)
 p_d=share(far_d,data.D_042+data.D_045)
 assert np.allclose(100*(p_d-p_c),data.pair_difference) and (p_d>p_c).all()
 assert (data.pair_term>data.within_term).sum()==(data.pair_term.abs()>data.within_term.abs()).sum()==47
+coverage = pd.read_table(source / "figure6_library_coverage.tsv")
+eligible_far = coverage[["C_far", "D_far"]].min(axis=1).ge(20)
+assert np.array_equal(eligible_far, coverage.passes)
+assert len(coverage) == 74 and eligible_far.sum() == 43
+assert set(coverage.loc[eligible_far, "sample"]) < set(data["sample"])
+late_organ = coverage[coverage.series.eq("Cardoso-Moreira") & coverage.day.ge(16.5)]
+assert len(late_organ) == 12 and not late_organ.passes.any()
+assert late_organ.loc[late_organ["sample"].isin(data["sample"]), "day"].tolist() == [16.5]
 inventory=pd.read_table(source/"dlk1_prenatal_inventory_audit.tsv")
 assert len(inventory)==132 and inventory.biosample.is_unique
 liver=inventory.loc[inventory.tissue.eq("liver") & inventory.second_eligible]
@@ -114,6 +145,7 @@ with pymupdf.open(root/"article.pdf") as pdf:
         with pymupdf.open(root/path) as original:
             assert original[0].read_contents().strip()==stream,path
     text=" ".join(" ".join(page.get_text().split()) for page in pdf)
-    for phrase in ["3.81","3.35","12.93","10,515","GSE90047","137,788,876","Robin Gounder","Samuel Schmidt"]:
+    for phrase in ["3.81","3.35","12.93","10,515","GSE90047","137,788,876","Robin Gounder","Samuel Schmidt",
+                   "3.07 in 45","3.47","1.33","109,137,992","Cornell University","Vaionex Corporation","Keywords"]:
         assert phrase in text,phrase
     print(len(pdf),"pages,",len(embedded),"verified vector figures,",len(keys),"resolved sources")
