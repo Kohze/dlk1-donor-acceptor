@@ -6,13 +6,16 @@
 \usepackage[hidelinks]{hyperref}
 \providecommand{\doi}[1]{\href{https://doi.org/#1}{doi #1}}
 \title{The upstream \emph{Dlk1} splice donor preferentially pairs with distal acceptors in fetal mouse liver RNA}
-\author{Robin Gounder \and Samuel Schmidt}
+\author{Robin Gounder\textsuperscript{1}\qquad Samuel Schmidt\textsuperscript{1,2}\\[0.4em]
+  {\small\textsuperscript{1}Vaionex Corporation}\qquad
+  {\small\textsuperscript{2}Cornell University}}
 \date{}
 \begin{document}
 \maketitle
 \begin{abstract}
 During RNA splicing, the choice of a donor and an acceptor determines which sequence is removed. A pairing preference in tissue RNA can arise when different cell types use different sites. We asked whether donor and acceptor choice remain associated within individual cells of the developing mouse liver. At \emph{Dlk1}, two donors can each join four acceptors arranged in two pairs, allowing us to distinguish the choice between pairs from the choice of a site within a pair. In all 48 fetal liver libraries with sufficient coverage across three collections, the upstream donor more frequently joined the farther pair. Median differences between donors ranged from 17.5 to 28.4 percentage points across collections. Within 65 informative DLK-positive cells, the upstream donor had 3.81 times the odds of joining the farther pair compared with the downstream donor (95\% confidence interval 1.79--9.34). Among reads reaching that pair, the estimate for choosing its last acceptor was less precise (odds ratio 1.13, 95\% confidence interval 0.55--2.51). Requiring both donors to reach the pair also favored the rarer upstream donor in simulations with randomized donor labels. An independent liver series reproduced the preference from E12.5 through E17.5. The two donors had nearly equal shares in its single E18.5 library. Thus, donor identity helps predict which acceptor pair appears in mature \emph{Dlk1} RNA within fetal liver cells. The respective contributions of splice-site recognition and RNA survival remain unresolved.
 \end{abstract}
+\noindent\textbf{Keywords}\quad DLK1, alternative splicing, splice-site pairing, splice donor choice, splice acceptor choice, fetal liver development, single-cell RNA sequencing.
 \section{Introduction}
 Sequencing of mouse Pref-1 cDNAs established that alternative in-frame deletions produce several forms of \emph{Dlk1} RNA.\cite{ref9d8effc7271c} Two splice donors, D and C, lie 60 nucleotides apart and can each join the same four acceptors. The nearer pair spans three nucleotides and the farther pair spans six. This arrangement allows two questions to be asked of the same junction reads. Are junctions from the upstream D donor more likely to reach the farther pair? Among RNAs that reach that pair, does donor identity also predict which of its two sites was used? Experiments at other loci show that a donor sequence can influence the relative use of closely spaced acceptors.\cite{hujova}
 
