@@ -1,0 +1,234 @@
+project	study_title	organism	n	theme	order
+SRP043599	Transcriptional changes in murine adrenal glands after TSPO deletion	mouse	6	endocrine	00267c7c9d1d6b12e4c6907878d6d7d9629e7aa134c4dd54753e851fca98cf39
+SRP115984	The E3 ubiquitin ligase Siah1 regulates adrenal gland organization and hyperaldosteronism	mouse	8	endocrine	033e21e024cc4a18f6d98939d8b30048447d284dff983e3e1b2cb7545f7f29f9
+SRP164888	Transcriptomic profiling of LPS-induced adrenal inflammation in WT mice	mouse	6	endocrine	0b302b845e93ffbb767901c8c2217c6eaadcf115474bdaee1b8c731687fbebef
+SRP155485	RNA-seq analysis regarding adrenal gland contribution in mouse steroid synthesis	mouse	22	endocrine	0bfd832d6520f78d8d76a162fe0f3c7392ff235ca18c8ee5ce93d9ae51f4d1a1
+SRP134017	Single-cell transcriptome dynamics in stabilized pituitary gonadotrope cells [smartseq_pituitary]	mouse	56	endocrine	1bba1e7cb7a516b64e7c2a4f76937f29c230c4326e4c5a6012c5947e73d93fee
+SRP121492	Antagonistic modulation of NPY/AgRP and POMC neurons in the arcuate nucleus by noradrenaline	mouse	5	endocrine	39a65d41f9b3760bb78650f86a50c114d7918c95bbfc4227db4f4fcf0b8cbcfe
+SRP154934	Crebbp loss drives small cell lung cancer and increases sensitivity to HDAC inhibition [pituitary tumor]	mouse	17	endocrine	4d9fef0c5f875f0ea66e452ee62e442f2a6d2a4bca3a7fec00fa82b5350070a8
+SRP158520	Transcriptome analyses of somatotropes and lactotropes reveal novel regulators of cell identity in the pituitary	mouse	10	endocrine	6fab14b572f640019e2ca90151d34d678db3d668b54509624c6e7d08e4128b65
+SRP119276	RNA-seq of maturation stage pituitary mouse cell lines and NIH-3T3	mouse	5	endocrine	8a7dbf93e7db3fc9730476611cee67da92e762571c014791f444f90f1593797e
+SRP062567	Expression profile of mouse carotid body and adrenal medulla [RNA-Seq]	mouse	6	endocrine	8cfd2a9132c35b38c2c47ee93648d1cd502fd369d8aafbf68c74d73afceadca0
+ERP110111	RNA-seq transcriptomic analysis of mouse sympathetic neuroblasts and adrenal chromaffin cells	mouse	16	endocrine	96bc38644ff25b2345fd3d168efb18bc5b5f1d71f132bfe2f82dbd700c64ebee
+SRP172178	In vivo verification of the pathophysiology of lipoid congenital adrenal hyperplasia in the adrenal cortex	mouse	13	endocrine	cac3dbe93d7b8ca864856f63e962d4e0586dec21b48242095c0eebb9cff84a53
+SRP090248	RNAseq in primary pituitary cells	mouse	8	endocrine	d871023a1b1fb9270d5ef6e64f4f2046cde1e582a7887eb3e0d7ff86c48aebc1
+SRP189061	Transcriptome of heat-stressed lactating mice in hypothalamus, pituitary and mammary gland	mouse	48	endocrine	ec02906f86aa2c81ce14d3dab2a7be2e3a0ad5c2ddcc6077b01a36a3ab59ff61
+SRP212107	Sleep Deprivation Alters the Pituitary Stress Transcriptome in male and female Mice	mouse	28	endocrine	f44809a19aaf9a9632c1833866e0cfc8619c9867ac24cb3195a188f3371978f8
+SRP095348	Transcriptome of testis, pituitary and hypothalamus in Plag1 knockout versus wildtype mice	mouse	24	endocrine	fb103498ccde221eaac32b53720dc5186a25ed970eba161082d7778063963e44
+SRP033779	Transcriptomics analysis of gene expression in normal and FTO, METTL3 deficient Mouse embryo fibroblast 3T3-L1 pre-adipocytes	mouse	6	fat	02de4467108f728c3bae01b3b19fd9077e30853c11b86a87348fe9d8ac3c6599
+SRP148550	Next Generation Sequencing Facilitates Quantitative Analysis of the control 3T3-L1 (3T3-L1-NC) and LIGHT (tnfsf14) overexpression 3T3-L1 cells (3T3-L1-LIGHT) before and after differentiation into beige adipocytes	mouse	12	fat	0440edd54fa92ce226dfa4f51449d4c55d53c0977034dc2dded1751bf0c17612
+SRP072737	Epigenetic Plasticity Drives Adipogenic and Osteogenic Differentiation of Marrow-Derived Mesenchymal Stem Cells (RNA-seq)	mouse	24	fat	1a5b3c21b1ec2acaaa54e32dba7d6be804e63f73912e208b21efbe94b7312f0a
+SRP160110	Fibroblast activation protein restrains adipogenic differentiation and regulates matrix-mediated mTOR signaling	mouse	10	fat	1de8abcf21641e14f31c59d1609616e1667edde551f39e0855369881fb08b2b2
+SRP133251	H3.3K4M targets MLL3/MLL4 to prevent enhancer activation in adipogenesis	mouse	4	fat	22843d242042c08c49d21c5d38ea66335d984b9d626e59927ddd652cfbfb2c02
+SRP044118	BRD4 links carbohydrate and lipid synthetic pathways to a core transcriptional network for a cell-type specific metabolic response (RNA-Seq 3T3-L1)	mouse	3	fat	27171276274d5bc8e2beb9e6623fc5136992f0b474d061dcf594389cceb70662
+SRP070499	Odd skipped-related 1 (Osr1) identifies a population of embryonic fibro-adipogenic progenitors regulating myogenesis during limb development	mouse	4	fat	27558311038d65b6c1543599b84d73f6289981fa4a87ee78f233300fd5d66886
+SRP159822	Zfp217 orchestrates m6A mRNA methylation and gene expression to promote adipogenic differentiation	mouse	12	fat	2d915190209f1e71925e702903ff47f847828dac38b6a63312b792f94f28ac6d
+ERP116570	Time-course RNA-Seq of 3T3-L1 cells as they undergo adipogenesis, with both control samples and samples treated with Isoproterenol	mouse	44	fat	31b1cb13816b80f96768f21b9a9eb58a9b9558d7584c4d02e4549092eb6cd184
+SRP158162	Sox9-Meis1 inactivation is required for adipogenesis, advancing Pref-1+ to PDGFRa+ cells [GFP+ RNA-Seq]	mouse	44	fat	3499b8fbc40f444e8166b8117dda6e70a2762bbcf72cde39883fb9102ab62330
+SRP224951	Role of Mineralocorticoid Receptor (Nr3c2) in Adipogenesis and Obesity in Male Mice	mouse	24	fat	36737a4a9bd91b226688882e273cbb3bf49050427e081f5bbf11d06d3f3540eb
+SRP119259	Characterizing the transcriptional profile of murine 3T3-L1 adipocytes with altered expression of Dnmt3a	mouse	12	fat	3824003bb0b46ba1f4407c501dbc80b37e8c9b62242e4bc6a38a17fc7769a7a2
+SRP144034	Fto knockdown in 2-day post-confluent 3T3-L1 preadipocytes	mouse	8	fat	3c38aeb086f1f5f2b3af80eebd0e9738b0f95988a5221da864548a7f27e103da
+SRP065028	MLL3/MLL4 are required for CBP/p300 binding on enhancers and super-enhancer formation in brown adipogenesis	mouse	9	fat	40c1931cc5e149f7048806e029dd23e5e64e44be4a8a449b7b2e26ef491b8835
+SRP016054	Histone H3K9 Methyltransferase G9a Represses PPAR? Expression and Adipogenesis [ChIP-Seq and RNA-Seq data]	mouse	11	fat	49758221cb5e4469db67577a767da2ffc83f4182fe2043ece2cb0103c8f2a8fa
+SRP029236	mRNA expression profiles of WT and MLL4-/- during brown preadipocyte differentiation	mouse	4	fat	4b873bbe9b2d0b69c01cdb3fc58253bfcff92ef0fb8fcf75b9aeff460217a336
+SRP029985	Lysine-specific demethylase 1 controls beige adipogenesis	mouse	12	fat	4ce995feb06f411cb8224d27925953194c26be55e4384b4396252941d23ec60d
+ERP116672	RNA-Seq of mouse Irx3-KO and Control ME3 cells on days 1 and 7 of adipogenic differentiation	mouse	24	fat	527cd728b4e8f475692c8dc910ba0e7a8ac610b9d16d53491cbce4ae4431852d
+SRP045529	Ebf2 is a selective marker of brown and beige adipogenic precursor cells (RNA-seq)	mouse	4	fat	53e2bbc1c68372046f242d80329258f8c6b136b629af9636ff61e832e8cb7611
+SRP136273	Mouse polycomb group gene Cbx2 promotes osteoblastic but suppresses adipogenic differentiation in postnatal long bones	mouse	6	fat	5ac5f04c77b100cc6f6f56b6087ec84a5a8d9c7fcebd194247d52f748e91546a
+SRP074207	Dynamic DNA methylation landscape defines brown and white cell specificity during adipogenesis (RNA-Seq)	mouse	6	fat	5e5ceb8dcbc304309348f1ae0a82af1de06d17e33b83e50eadb51dafeb2d5f63
+SRP082980	Ciliary Hedgehog signaling restricts injury-induced adipogenesis	mouse	8	fat	5f853a1683f41e4537ad431a3cf281889bb1d49a88b1d66c47f5ee58a1cd6070
+SRP218428	Protease-activated receptor-2 promotes osteogenesis in skeletal mesenchymal stem cells at the expense of adipogenesis	mouse	12	fat	677570bceb371ecf4ae2cb98ce79182104ced9ad3c08b720d3bfc64f5bc1af1a
+SRP148291	Denervation-Activated STAT3-IL6 signaling in fibro-adipogenic progenitors promotes myofibers atrophy and fibrosis	mouse	12	fat	6c1400eb2f83578033f20f192cdff3de99ff35358e353d035d7876ca85c69c78
+SRP117574	CACUL1 reciprocally regulates SIRT1 and LSD1 for PPAR? repression and anti-adipogenesis	mouse	4	fat	791360ef75e8a6762e71cc9be12e7c1b7b842e499c6907bd0a12a7b566bafdc2
+ERP109794	RNA-seq of ZFP30 knock-down and knock-out in mouse 3T3-L1 and IBA cells during adipogenic differentiation	mouse	40	fat	7d1cf2a0c2be1a4511a9206afe173e600bcc45856e812ad2395326692d8385ed
+SRP033778	m6a peak analysis in normal, FTO deficient and five stages of adipogenesis (D-2/0/2/5/10) in Mouse embryo fibroblast 3T3-L1 pre-adipocytes	mouse	18	fat	887e5bb88683550b2f77d4f04efb27a096d2cf9f91c9584af0f4affeb68de02d
+SRP092793	Characterization of transcriptome changes induced in 3T3L1 adipocytes by expression of Adenovirus subtype 5 protein E4-ORF1	mouse	6	fat	9264804114ca89ef2573177de27a576c93abb9236e302a9659761688fb418a29
+SRP191358	Effect of inhibition of PI3-Kinase p110alpha on saturated fatty acid-induced gene expression alterations in murine 3T3-L1 adipocytes	mouse	8	fat	968715be775d2a0941567a398b4f1bdd78cc2a6ed2db223e0183509bb96b63be
+SRP165799	Bmi1 suppresses adipogenesis in the hematopoietic stem cell niche: RNA-Seq	mouse	6	fat	9efc13f6522199aab1bc2133ed9ebcf5c2752b5880fd82531f6b5d5020fdb47b
+SRP195587	Next Generation Sequencing Analysis of Beta-actin knockout (KO) and wildtype (WT) Mouse Embryonic Fibroblast (MEFs) Transcriptomes Under Adipogenic Induced Conditions	mouse	6	fat	a4afb035dcc7e0182939334314348a0124bbe17f5919aa5fd3dccaab8da15d4b
+ERP104606	mRNA-seq based gene expression profiling of differentiating murine brown preadipocytes (IBA)	mouse	14	fat	aa71cefa41cf51e1a6ec928ddea6af9082c5103f482ff51f414f796f0979f653
+SRP111117	Transcriptomics analysis in 3T3L1 preadipocytes with activation of p53 via Nutlin-3a treatment	mouse	4	fat	b265582c991283faaca1bd126553605707aa9f2e01cee2b691bfaac66b844d5c
+SRP174217	The RNA-binding protein HuR is a negative regulator in adipogenesis [RNA-seq]	mouse	16	fat	b44723ea573a41a01521e68c425e40e71cb22aa0066dc8ef96ff412e69aea493
+SRP108479	Gene expression changes in Ing1- and Gadd45a- single- or double-knockout mouse embryonic fibroblasts during adipogenesis	mouse	12	fat	b4e52a90f88a8f0fc243dea4b4c6e3e3c5eaa3e419ab25869315ae064693ab5c
+DRP004228	The Autism-Related Protein CHD8 Cooperates with C/EBPb to Regulate Adipogenesis	mouse	6	fat	ba86f1739ad7666e9329beb91d5b5854508f72f2273c1d7ddda05fff75b9ffc3
+SRP146069	Expression profiling of mouse bone marrow skeletal progenitors with osteogenic and adipogenic potential and adipogenic progenitors treated with IFN?.	mouse	54	fat	c7b096fa5434e41954b8585a4b5586ebed831e7c8974562e09d1e9e9337f72a5
+SRP119866	Gingolic acid, a sumoylation inhibitor, promotes pre-adipogenesis but suppresses adipocyte maturation	mouse	4	fat	cca9256970b2915528e3f3c9945c77d9613c3c33c084928931f3104bf9661954
+SRP174218	The RNA-binding protein HuR is a negative regulator in adipogenesis [Ribo-seq_RNA-seq_matched]	mouse	4	fat	cefbbbe55d6f5604c7f501dd7bbaae81fd6b177f8d1fd31eefb24d0423743f79
+SRP126488	RNA-sequence analysis of immortalized, differentiated preadipocytes derived from inguinal subcutaneous white adipose tissue.	mouse	11	fat	e51d9ecee915d480a57b66fad6a93cbf78ccd7917cff14382895c416ce4eea07
+SRP074478	Characterising the transcriptional profile of murine 3T3-L1 adipocytes with altered expression of IRF3.	mouse	18	fat	e8dd1404a8408fa8be5b790eea7007a493a0efd8b34a83a2a148edba7b40ec82
+SRP145105	Comparative transcriptomic analysis of 3T3-L1 adipocytes with modulated level of Foxk1 and Foxk2 transcription factor	mouse	20	fat	f032e876d9ec61afef1aa84beceafe0a449ed7c42d8b200671c96ad5387affec
+ERP013883	Transcriptomics_of_osteogenic_and_adipogenic_progenitors	mouse	24	fat	f7971730c138080ed53992b3805a34cc8c333aadd5ce4c385742fb03c369c2c9
+SRP191118	Targeted deletion of Tcf7l2 in adipocytes promotes adipocyte hypertrophy and impaired gluose metabolism [preadipocytes]	mouse	6	fat	f8494fb489c7215a013289460ea2b9b7b5fcd9140da140b44b20cd1e629d87a7
+ERP115713	RNA-seq comparison of fibro-adipogenic progenitors (FAPs) from wild type, mdx and cardiotoxin-injured mice	mouse	12	fat	fb0f586af70466a05bdaf590f6ab55bf2ffc11ac17633740290abbc571f41e10
+SRP091932	Role of N-a-acetyltransferase 10 Protein in DNA Methylation and Genomic Imprinting	mouse	4	imprint	0ca92226bc2f091bba0a7d6694cd2b38d866931bfe7416765124da7fee9d4700
+DRP001248	White Fat, Genomic Imprinting and Obesity	mouse	6	imprint	118754211626c29b6fb26349cc71cd875a10f607aa6ae2c26881f45d4fcee57e
+DRP003771	Transcriptome analysis of Dlk1-Dio3 domain in BAC-TG mice	mouse	14	imprint	169611ba1bf2f98cf0034cc9cdfd6bca35a2c657ad24017a008b87de743dd1af
+SRP026100	Targeted disruption of Hotair leads to homeotic transformation and de-repression of imprinted genes [RNA-Seq, ChIP-Seq]	mouse	6	imprint	21713fc997ec693d617b475138b5352d2d1df44245045f2b8ac99cfdb2ce6078
+SRP051521	Allele-specific regulation of gene expression through enhancer function and transcriptional elongation control at imprinted loci	mouse	12	imprint	29a16c1b7461e38b93e4a1d84bd49f4bd185d275bf477aa6844cad6842fded19
+SRP079982	Zac1 is a regulator of the imprinted gene network (RNA-seq)	mouse	8	imprint	2fe115cf868f22d6ee13705996aee130ef362613c53ec8ee51f89eaa080d6ca5
+SRP174200	Dlk1-Mediated Temporal regulation of Notch Signaling is Required for Differentiation of Alveolar Type II to Type I Cells during Lung Repair	mouse	6	imprint	386d197efd9a7a8bace4302354433e6fc318eb0360726c3835d40109d3bc0ca6
+SRP171629	Switching from Random to Imprinted X-inactivation by Maternal PRC2	mouse	18	imprint	3a3c22efec6be0639876bdae2632f6fa913ed1c36b54b3af148a706f3f5ab045
+SRP043271	Embryonic stem cell-derived cerebral cortex largely reproduces the in vivo epigenetic control of imprinted gene expression [RNA-seq]	mouse	31	imprint	3eab4be95ecd7ccd15d4617806f989e811e19c1fc8df55d3b5c1c4758616bf9d
+SRP152509	Maternal Eed knockout causes loss of H3K27me3 imprinting and random X-inactivation  in the extra-embryonic cells	mouse	17	imprint	48eee29766fa7c86bc67ff1d07b3c68aa8e0d17b8d5f51f1aa92f8eb21249695
+SRP137905	SETD2 regulates the maternal epigenome, genomic imprinting and embryonic development [RNA-seq]	mouse	26	imprint	50e1901f727a66f886c5d5aceda0476558c245107584b1fae32812cfa94f0318
+SRP108257	Plagl1/Zac1 regulates extracellular matrix genes and the imprinted gene network	mouse	16	imprint	5355e7388a3ae42967fc4e1e48997012f894534fdd7742ee0eda4ccab9d00a73
+SRP231427	Imprinted maternally-expressed microRNAs in induced neurons	mouse	12	imprint	585b6ff44e9d11570b55c8d64fb28e74633cabfe75cd06bd0cb157c0660b4e5b
+SRP108957	Meg3 non-coding RNA expression controls imprinting by preventing transcriptional up-regulation in cis	mouse	6	imprint	620245916d152b6f3f4ff1658de42d0d80cff7e32c92bbce9478dc130bd43438
+SRP092014	Loss of imprinting mutations define both distinct and overlapping roles for misexpression of IGF2 and H19 lncRNA	mouse	5	imprint	682dcf84dd5be0eb3f3ef12583632e03f0a15062ada0e6dfb4f6b5fd01758ca6
+SRP174099	Endogenous retroviral insertions drive non-canonical imprinting in extra-embryonic tissues [RNA-Seq]	mouse	29	imprint	7f5899ac744d36d3f0508d2f6bbad927d5bafa5a3e6bb3c945cb7da25af7fee3
+SRP095002	Identification of imprinted gene Grb10 to associate with the pluripotency state in nuclear transfer embryonic stem cells using high throughput sequencing technology	mouse	16	imprint	801067e78ada279cfd7c216bb770737db683d1ce9e1405ba138dcf0483655937
+SRP068749	A permissive chromatin state regulated by ZFP281-AFF3 in controlling the imprinted Meg3 polycistron	mouse	4	imprint	89cbca7064df3e822944dd5811db0019b156dc3f5612ee3fbb51b25ecf796bb9
+SRP130993	SCNT embryos are defective for H3K27me3 imprinting [RNA-seq]	mouse	4	imprint	8c37073c1510b4fc714590dd24e8576cc54e9489ee422322f4c912c8f84bd216
+SRP193267	Allelic histone-to-DNA methylation switch establishes secondary DMR  to maintain noncanonical imprinting	mouse	13	imprint	96a4e5e5252322acd759b2b4009a371290ff275fc43ca1f183c49c4473a63e29
+SRP117276	Genomic imprinting of Xist by maternal H3K27me3	mouse	4	imprint	99d3a945041e3edc1350d630c56cdf2146e8b803fe7656fac2c80cb1cc141094
+SRP052014	Tet-mediated imprinting erasure following reprogramming of spermatogonial stem cells to induced pluripotent stem cells	mouse	9	imprint	a35b88cd3084442124397928750a5255d82a6f7c6e4229b263c379d8a991c967
+SRP040627	Imprinted expression is different in visceral yolk sac and cystic embryoid body endoderm	mouse	11	imprint	a4afd3541a0e625221e1c9b36b19a44310a07f6049f16e129668802108469d89
+SRP115960	Transient expression of T-bet epigenetically imprints the Ifng locus for its expression in a distinct Tfh cell subset	mouse	12	imprint	a59af30b9cab8aeff6891ca558afde3d2a1484092a16cddb5b21d8719a1a4bad
+SRP049223	Transcription and Imprinting Dynamics in Developing Postnatal Male Germline Stem Cells	mouse	22	imprint	a66cc265af5518f97a0aea8fc1475d1998e499f82b3964c5a13441e154493711
+SRP058842	PGC reversion to pluripotency involves erasure of DNA methylation from imprinting control centers followed by locus-specific re-methylation	mouse	8	imprint	b12289859aa2e43519e38bc025533a57a15817b689b71d5c109f2ca26cb65bdc
+ERP109201	Using long-read sequencing to detect imprinted DNA methylation	mouse	8	imprint	c4eb6e72162307cb8e27d24bf9dab74d38762e3db0f9a71058bd73e2cecdb0f0
+SRP028713	Role of Tet1 in genomic imprinting erasure [RNA-seq]	mouse	13	imprint	ca86e5726a7dc34c8a9e083289fbbda56a4b8fe202981a19f534b394529b13ba
+SRP188865	The Airn RNA does not require any DNA elements within its locus to silence distant imprinted genes	mouse	23	imprint	cbd1de7b42b1a799710c3f93326bf3157f6593614cee7a9096669737d59abfff
+ERP111010	CTCF binding controls imprinted gene expression at the Dlk1-Dio3 and Igf2-H19 domains by structuring allele-specific sub-TAD organisation	mouse	6	imprint	d2d5398d4c4f3e0d056fdb4e4cfa3f53ecc3df409f4e0a1ecd0bc31ec9def14a
+SRP218244	Stellate cells, hepatocytes and endothelial cells imprint the Kupffer cell identity on monocytes colonizing the liver macrophage niche (RNA-Seq)	mouse	36	imprint	dc7377a78bdd3ae5f14d8db8ba0cf1cd5a9dbeff27acfdb468e27a4b014109ee
+SRP105081	Analysis of experience-regulated transcriptome and imprintome during critical periods of mouse visual system development	mouse	17	imprint	de79983931d69092ceb35e7d910d637475944085954ba9f6e474024c1d8313ef
+SRP111681	Allele-specific expression profiling of imprinted genes in mouse isogenic pluripotent tissues and cell lines	mouse	20	imprint	ea9741fdf9bfb38742d62a3ceb7022e858318a2af71c6d24e147643b96ef4e99
+ERP003264	Imprinting RNAseq	mouse	12	imprint	eb47060fcf4ff23fe460eebe201fc831f722b25e59945533841f72ef7ea8f0cf
+SRP133566	De novo DNA methylation at imprinted loci during reprogramming into nave and primed pluripotency	mouse	7	imprint	ec4924d1520a92b0e70f3a9aea6fc071c5f3600370e110012b3acf449fd7d3e0
+SRP069147	ZFP57 maintains the parent-of-origin-specific expression of the imprinted genes and differentially affects non-imprinted targets in mouse embryonic stem cells  (RNA-seq)	mouse	4	imprint	fec1a5a2a3dc84d6209cd3ad735e22b53293cdd8cd883692f69bfd4b6743acc4
+SRP126903	Transcriptional studies of FACS-purified embryonic myoblasts	mouse	28	muscle	0216fdc42d9dc82fe8a82b6b2b2ec946749cc51ced162de43a3ed378cc78b0a6
+SRP118716	Dlx5 signaling cascade controls cranial neural crest and myoblast interaction during oropharyngeal patterning and development	mouse	6	muscle	0ca98f46b77de65569e9bb6e239d45688ceabd935994d80123dafe3da99b4bd3
+SRP090060	RNApol2 pausing in quiescence of mouse myoblasts	mouse	6	muscle	0ef5acceb11e1924b70c5cb8157a5ab4c707e5bb20d652333d559b539b397cda
+SRP090590	Praja1 E3 ubiquitin ligase promotes skeletal myogenesis through degradation of EZH2 upon p38a activation	mouse	4	muscle	11b60d22911694af981e59955507d0280b496893da8a23b9343a28b0a0e73bb5
+SRP029343	mRNA expression profiles of WT and MLL4-/- after MyoD-induced myogenesis	mouse	4	muscle	1211b29ae4712dda36b4b06ef7f7f57e7a730ecc902822e72620b57202586679
+SRP059609	RNA-Sequencing of primary myoblasts from mice with a satellite cell specific knockout of the histone demthylase UTX/KDM6A	mouse	20	muscle	2107569773fc1dad2dcadac0986fa9b1e353b7908c5da4015cbd6aa16ee303d6
+ERP110553	RNAseq of murine myoblast used as cell type control	mouse	3	muscle	275da8cae1d13e92e3dc789236ccff6e7465f12d365658729dbe3bce7d603bde
+DRP002705	Genome wide mapping of histone variants in C2C12 cells	mouse	20	muscle	28e2add2cfef9d3cd5a33ef4526382a807d20c80d2fc07c6a785859f12c9e1c3
+SRP214575	Crebl2 regulates cell metabolism in muscle and liver cells (C2C12 RNA-seq)	mouse	12	muscle	3777f6ca38600f58428e624ad7192b1eb967c5d36fb9ea1d051493402482eea4
+SRP193476	miR-17-92 promote C2C12 cell differentiation	mouse	7	muscle	4d731a9d0c35f5858b9dc6819abdb2c3e4f962018a28353794f79cfc9470763d
+SRP195831	Next Generation Sequencing Facilitates Quantitative Analysis of primary myoblast cell treated with different concentration glycine Transcriptomes	mouse	9	muscle	4e4f5efd497a1bc5ba5d92fe1c202e97546b32a0e0b060fd823061a764a04d4e
+SRP063515	Response of C2C12-hN1?ECD to DAPT washout	mouse	6	muscle	56bdde549212a31e9b65a4f1f750fc250175d737bbefd50d127f5b4592f7ed63
+SRP184204	RNA-sequencing analysis to investigate genes regulated by CASZ1 in C2C12 cells	mouse	15	muscle	631a67b99c854e8002f7fb81b25f1897f7654f12301f7d605eb94dae9ebe8261
+SRP160431	C2C12 cells Transcriptome	mouse	12	muscle	658a116c85e1b023963f961415a08e893bb2885a68b37293ee1746463c404fd7
+ERP006908	We monitored translation at nucleotide resolution in a genome-wide high throughput manner, using ribosome profiling on the murine C2C12 cell line, a model for skeletal muscle differentiation. We simplified the existing protocol and developed a data analysis pipeline to characterize translation initiation during differentiation of myoblasts into myotubes, to detect switches in the use of alternative translation initiation sites, as well as to quantify translation.	mouse	4	muscle	6effe3c7a44c9c4e8e5f338dd5811b5ac191162c95071840f1cd581b742c3aea
+SRP161899	RNA-seq for transcriptome analysis in myoblasts, myotubes and osteoblasts trans-differentiated from C2C12 myoblasts	mouse	3	muscle	6f1b060ad66decb3942141ea2c8efd7e8dfa4ab7ce67477d725f66bad9e25bc6
+SRP013404	RNA-seq data of si-Snai1, si-Snai2, si-Snai1/2 and si-Scrambled treated mouse primary myoblasts	mouse	4	muscle	70779ae47373a2da19961e59c82305c31059831db7a7ad2bb0e3c914daaea8b1
+SRP133244	The Trithorax protein Ash1L promotes myoblast fusion by activating Cdon expression	mouse	12	muscle	72842a5c9fafb20273a23543bad7ce220c8223f4d462b2131f911341c72e23bd
+SRP123056	Linc-smad7 promotes myoblast differentiation and muscle regeneration via sponging miR-125b	mouse	6	muscle	73f5a7c9e20907a05a1dd6b341b219c33d677716cb52b5dc9d9058db496394e4
+SRP036149	Mus musculus C2C12 transcriptome quantification during differentiation	mouse	20	muscle	7c97f181b6a525a7cc9289d37b7501b50d57bc4dcf953a3ef99fb14f5f7d47f6
+SRP223218	Gene Expression Profiling of siRNA Knockdown and overexpression of SMYD3 in C2C12	mouse	26	muscle	804dd00a9b2453580d402757dfe4357ccee1d2c1d19ce0f59e7cccddee17c2e0
+SRP002400	DeepCAGE and DeepSAGE with proliferating and differentiated C2C12 mouse myoblasts	mouse	14	muscle	82ff641a1450085578680d7ca99d8ede47a655650a40af3ae55aaefe74a3e35d
+SRP105108	Determination of Lsd1 function in C2C12 myoblast cells by global transcriptome analysis	mouse	15	muscle	88dd80ac3423634c704d938120be20ad8da2348bee882ff2bf2568bd44154b94
+SRP200445	Dephosphorylation of HDAC4 by PP2A-Bd unravels a new role for the HDAC4/MEF2 axis in myoblast fusion	mouse	18	muscle	89699851fdffa7997ee96ddb6a8928379cd80ea5f39f35e2bf8d885a2ecfc3ed
+SRP185730	-catenin is essential for differentiation of primary myoblasts via cooperation with MyoD and a-catenin	mouse	6	muscle	8e192fff4dfb27d56d2778994407791b039d2adb04dcb1b8f2222537541d9953
+SRP064842	Transcriptome Analysis Identifies Linc-Yy1, A Novel Functional LincRNA During Myogenesis	mouse	4	muscle	8ebac4ca729ddde1467956b3ee62e71d4422c7a48bf6a8e235ec3ea9876e4dc4
+SRP115393	Genomewide analysis of Quaking isoform depletion in C2C12 myoblasts	mouse	24	muscle	917e1714baffefa33fe47d3802fb1cbf1c93f9b1261f17b3335f470fbd88850a
+SRP026045	Activation of the aryl hydrocarbon receptor by dioxin during embryonic stem cell differentiation disrupts the expression of homeobox transcription factors that control cardiomyogenesis	mouse	24	muscle	9905cc64e659e9e517ad4e0302e8ca85b15c47386061a27bc6a0ac42757019cf
+SRP119182	A TAD boundary is preserved upon deletion of the CTCF-rich Firre locus [RNA-Seq, HiC_C2C12, ChIP-Seq]	mouse	12	muscle	9e3f2e1c16b3fe87e7e6f8452fb2df8122730ffd21e94c3ccc316269fad2a1a9
+SRP111131	Polysomal profiling in control and Ddx27-/- C2C12 myoblasts	mouse	6	muscle	a10fa714bbf7ccb4cb76297d20046ecbe87bcc551050283e975c1d82fabc8d13
+SRP200843	mouse C2C12 cell transcriptome sequencing	mouse	6	muscle	a20b78b923b99fee3496fa9d3fd357778832f689aef08d87586896003d4f6d55
+SRP076041	Specific and redundant roles of TEAD transcription factors in C2C12 cell and primary myoblast differentiation (RNA-Seq)	mouse	24	muscle	a2ecfe36946777b6df3a40ff5e275af337f72bd5d31557c3fd68a5dbdafc93a7
+SRP021492	RNA-Seq profiling of C2C12 cells with exogenous expression of Mef2Da1 and Mef2Da2	mouse	3	muscle	a919f12b1b6eb736e6187b35466a2f222a66ea1fb5ede4809b50e98e5c85451f
+SRP144694	Analysis of Changes in Gene Expression and Genomewide H3K27 trimethylation Triggered upon C2C12 Myotube Differentiation in Normoxia versus Hypoxia	mouse	8	muscle	bf44db4f405fa02c4cfaa3eb5629eed83402b99fb3f76ffa624d79df093f4d37
+SRP115485	Next Generation Sequencing Facilitates Quantitative Analysis of Control and FoxM1-knockdown C2C12 Transcriptomes	mouse	14	muscle	c195ed127bf327ae1bd480c49e32a34117f20d9b01423a3b2eff2e60fe2e04b7
+SRP078068	Transcriptome changes during the differentiation of myoblasts into myotubes	mouse	6	muscle	c993253b463a84d32e2e55ddf45a661660ed81ae847b0950b5061201a09d680e
+SRP043682	Rbfox2-coordinated alternative splicing of Mef2d and Rock2 controls myoblast fusion during myogenesis	mouse	5	muscle	c9a6b4d2e8b7d3d98251d1b2af884bca7bd37f08c5759e2b90c6d8c04108a5fc
+ERP111443	RNA-seq comparison of immortalised myoblasts from dystrophic and WT mice	mouse	8	muscle	cb333ff5f68d8ce8dd33931066c5f2eb8fa249b1c9850e10f5a3934dbf616c34
+SRP164421	Ammonia treated C2C12 myotubes RNA sequencing	mouse	6	muscle	cdd0299461440f24f4c43ab3a5383de359c7f0c23434725c64346d668ad07bb7
+SRP065380	Experimental identification of microRNA targets in Mus musculus C2C12 cells	mouse	16	muscle	dfe3755db7786e612ecae2599010b8c4a02172266a13e0fe2c1f1527d2a15681
+DRP004738	polyA RNA-Seq analysis of C2C12 cells treated with siRNAs	mouse	10	muscle	f28fe73441d26abd8b8ba37c8f2051bf3268c0df8a7068fe026cf78950d55d14
+SRP119167	PITX1 Promotes Chondrogenesis and Myogenesis in Mouse Hindlimbs Through Conserved Regulatory Targets [RNA-Seq]	mouse	18	muscle	f6daa034cf93526b70ec2afc65c0ccce60bf92324c359a28218a78f83d19ef37
+SRP131008	Promotion of myoblast differentiation by Fkbp5 via isomerization of Cdk4.	mouse	9	muscle	f6dd3ed59928f2a2c0f2440f3f2677745e0d7f9e510d53119c8d9a99b524b98a
+SRP174054	The Possible Role of Complete Loss of Myostatin in Limiting Excessive Proliferation of Muscle Cells (C2C12) via Activation of MicroRNAs (mRNA-seq)	mouse	6	muscle	fb941efe007150f90e21dd8b593c229f04261f3d976141fdebdfc1d5c66fec38
+SRP316599	Long-term impact of placental allopregnanolone insufficiency on the mouse transcriptome of cerebral cortex, hippocampus, hypothalamus and cerebellum	mouse	48	placenta	09a592c9b02ad93f4125eb9341b798cffe870bd5df997550ed1b1dfc55304e4c
+SRP011430	Profiling of differential allelic expression in mouse placental tissues from two reciprocal crosses at embryonic day 13.5 and 17.5.	mouse	18	placenta	0b475a231e9ee8686a4b9a7c26aa56854e236903c4ee06f693ad6933b4168c7a
+SRP117214	Angiogenic factor imbalance precedes complement deposition in the placenta of preeclamptic-like BPH/5 mice	mouse	8	placenta	0b6d885a10e01e5676ffbea8eec203dd92ef5d50269c658d0ccaa75c867f8ab5
+SRP135823	KDM5B decommissions the H3K4 methylation landscape of self-renewal genes during trophoblast stem cell differentiation [RNA-seq]	mouse	5	placenta	16352372c44e4675e909a0c8ed70ae1e45cc639145848eceb227b0214fbc849b
+SRP072420	Arid3a is required for mammalian placenta development	mouse	6	placenta	16eb63f069850efc01cf9d1e858545c64b6633da20602f3a846125aaaa460b78
+SRP137723	The placental transcriptome in late gestational hypoxia resulting in murine intrauterine growth restriction predicts adult cardiometabolic disease	mouse	15	placenta	1740ee4a34a1da9410702e0d7e827f5aaaae8824465234c7355645b3a04febf6
+SRP133742	An exploratory study to examine the effects of maternal choline supplementation during mouse pregnancy on placental epigenetic markers (mRNA-seq data set)	mouse	12	placenta	1a2ec35bbb9d4e2a702b14352c318ea3271182a52d835a4b9ef5de04c2a29761
+SRP065769	Transcriptional regulation of trophoblast cell fate	mouse	28	placenta	22cf635cc32df92038cb75a5188f39a2d245bbb4552ededa3c237db2de8c7660
+SRP133228	Super-enhancer-guided decoding of gene regulatory networks in trophoblast stem cells	mouse	18	placenta	2921165ee699e98ebbb677cda6c14cb0b22993594c07896521bca0a5177b8e21
+SRP156731	Placenta and uterus transcriptomes from transgenic mice expressing human corticotropin-releasing hormone in placenta	mouse	20	placenta	2b8bb5fe231b7704222113cccfb2548427399c460c13c243b933e43ef29bcfd8
+SRP163094	The placental-mammal specific miR379-410 microRNA cluster restricts sociability in mice	mouse	6	placenta	32abbf9151fc0c9ec86229483bd698d6f720a9479a1d8bfbaf98c2e1e2cbab9b
+SRP170424	Functional evaluation of transposable elements as transcriptional enhancers in mouse embryonic and trophoblast stem cells [RNA-seq]	mouse	9	placenta	411052194b6b547fef83a77b7ccf764806d66641d242b8503e0c0f247ffb567d
+SRP109615	RNASeq Analysis of Embyonic Day 9.5 Placenta from WT and ELABELA-/- Embryos	mouse	12	placenta	452860050162c07b3eec6748cb60ea13bbbf0b18376d18987bd9e779515fce54
+SRP051710	Extensive Nuclear Reprogramming Underlies Lineage Conversion into Functional Trophoblast Stem-like Cells	mouse	20	placenta	45abfc87f71eb15d7dffcd2cad96d76b414b8f853dbdd558470879f1461985d6
+SRP098643	A family of double-homeodomain transcription factors promotes zygotic genome activation in placental mammals [RNA-seq]	mouse	18	placenta	4e5d65b8e6e4bb5b8eded01d80b46cd5c7a8f70cefcec6a17319e15a6910baa4
+SRP110068	e9.5 Placenta RNAseq IMB-ASTAR 2017	mouse	12	placenta	4f27a6dc014565824926bef0e18bdfa5c12cd0f722b245016bfa3bf9da93caac
+SRP029516	Trophoblast giant cell underrepresentation (sequencing)	mouse	6	placenta	5081922c0dc5e3cd5a9730e3709afbc5c9fbaf8e7c4886c8c178d2cf146756f3
+SRP087708	Effect of prenatal dexamethasone on sex-specific alteration of placental gene expression	mouse	8	placenta	5798d862f463b0b07d67bca31b07596ca17be8c619260f50b6856d9518aa6968
+SRP133436	RNA-seq analysis of Slc39a8(neo/neo) versus wild-type mice: yolk sac, placenta and fetal liver, kidney, lung, heart and cerebellum	mouse	40	placenta	5a511c94e2295d9beef9578b7bca1406187870c73c6963c0ad8696a6e4da4343
+ERP023265	Transcriptome_analysis_of_wild_type__mutant_and__rescued__mouse_placentas_at_mid_gestation	mouse	45	placenta	5ab0da9df45b79ca764f913055fcf8acc212ebfbac6921805fe6355c6d470210
+SRP048718	Epigenetic memory of the first cell fate decision prevents complete ES cell reprogramming into trophoblast [RNA-Seq]	mouse	8	placenta	6a9c1fc0ea463d655785395fbaeba765692ef4074f822e63304578099106985f
+SRP109122	Fosl1 transdifferentiate embryonic stem cells to differentiated trophoblast stem cells (RNA-seq)	mouse	3	placenta	70109ae85a46c6263397aaa6ecdaffb0f1598fe9c216e1106876c50fedb0a3c4
+SRP166878	Evidence for functional interactions between the placenta and brain in pregnant mice	mouse	32	placenta	71cc4bb381063b88bd500ec16ed7743a4d1b1a37e7ff217adc5d1eaf9ce193da
+SRP102624	Transcriptome of Trophoblast Stem Cells	mouse	10	placenta	78783e6695cff6ff12b44676db5937b6eebc070cf5b2a271d50d2386e7232fac
+SRP144932	Placental contributions to hypothalamic development	mouse	46	placenta	7c6145901d8f9240ea1dee9a0e42291c13e2652607265d5e47934b1f592a5571
+SRP178560	Next-generation sequencing of murine trophoblast-derived and pregnancy-associated exosome-enriched extracellular vesicle microRNAs	mouse	12	placenta	7f724b74311231d41a9e8b92e183e3991ae9e426cdddacf32ec75135adfdcf6f
+SRP133035	Placental miR-340 mediates vulnerability to activity based anorexia in mice	mouse	12	placenta	841e03f99bed9c9269c542402d0a6b41c3304e338a255ed1fa928db249bc6e9f
+SRP131356	A novel role of Tet1/2 proteins in cell cycle progression of trophoblast stem cells	mouse	9	placenta	8602f25be918b84f868ab212c2f65aff97f015f7496b297c979b235a378e2e75
+SRP018860	Genome wide RNA-seq analysis of E14.5 Smchd1 wild type and mutant placenta	mouse	20	placenta	86a4ffb14e5e9b0a76b2219ad05ab38ca15c54ba0707f1a19095de85827ebdb6
+SRP050982	A survey of imprinted gene expression in mouse trophoblast stem cells	mouse	7	placenta	87f9ba7938118eb91956de43c22e9353a8fe4c4b8ee4dbd8237369f54e96ba22
+SRP155755	Unique Trophoblast Chromatin Environment Mediated by the PcG Protein SFMBT2 [RNA-seq]	mouse	4	placenta	8fc49bbc4ed115b5edcd23afd5bf885a9f2904f06730fcf6da2dbf775c40cd4e
+SRP070995	Trophoblast stem cells (TSC) global transcriptome in stemness conditions after treatment with Lsd1 inhibitor or induction of Lsd1 depletion [RNA-seq]	mouse	4	placenta	a8251f6750114e3f20d5d95c69d396634c1e22e36cddbf6c718446d03dfe8d09
+SRP223077	Mouse Klf14matKO Placenta mRNA-seq	mouse	8	placenta	a853b4fdeef0fddc6112494a72b5d841cb4a09ff540ddc7d7b6726824aa1816d
+SRP095157	MAP3K4 Kinase Activity Controls Chromatin Remodelers for Transitions Between Epithelial and Mesenchymal Phenotypes in Trophoblast Stem Cells [RNA-Seq]	mouse	3	placenta	aac4d518505d80af4a7326dfeae3e63b1a086e5f832a1787490879888b79b60e
+ERP010471	Fgf and Esrrb integrate epigenetic and transcriptional networks that regulate self-renewal of Trophoblast Stem Cells	mouse	25	placenta	b3d8018b4f7afda27740cc32ad5e724f4ae2040bb5b68ddac71202b1f66a3c33
+SRP055147	Maternal DNA methylation regulates early trophoblast development	mouse	21	placenta	b48b43c7659420817a66db681e7de98f3e20a14599310ca51b526265cdf39549
+SRP148996	RNA-seq distinguished dominant inflammatory profile in placenta from a preterm labor mouse model and control	mouse	7	placenta	ba2d83f0fd5e6058e9d59a1a039fa37a7b699ca2df2c58c1e4c8ededa86b6c23
+SRP103770	Ehmt2/G9a controls placental vascular maturation by activating the Notch Pathway	mouse	16	placenta	bdf209ba62cc7724143dc635dbd5788cc08749cbf20c0a8d6a520f0f32148e0b
+SRP185733	Placental effects on maternal brain revealed by disrupted placental gene expression in mouse hybrids	mouse	44	placenta	bef4ede62c6e97aa56e60509cb6bf705442a486f9978e5fc59d36629a4b79dc3
+SRP101368	The eutherian-specific miR-290/miR-371 cluster modulates placental growth and maternal-fetal transport	mouse	7	placenta	cf6aa4877edbb47614cf4ee4f90645b580d779f49442e5cdc00ade342fc1c67e
+SRP017388	F1 Interspecies Hybrid Analysis Reveals Parent-Of-Origin Bias in the Mouse Placenta	mouse	31	placenta	d3b45fe2b9cec5fef42c7796922efdbc23b066d25224082712bec4e792a53e7e
+SRP006971	Profiling of differential allelic expression in mouse placenta from reciprocal crosses	mouse	17	placenta	d486c2e1493d183f848776ecb64b1a01fc463dda37566ab4966a48f66bcdf328
+SRP075761	Epithelial membrane protein 2 (EMP2) deficiency alters placental angiogenesis mimicking features of human intrauterine growth restriction.	mouse	6	placenta	d87666f89740d6a8b6b7933a432dfe3c1eff23ea17d425cebe7b120dddf3c147
+SRP180280	Fetus-derived IGF2 matches placental development to fetal demand [RNA-seq]	mouse	8	placenta	de230727e33014ddcd5189167130c496a1da2b67ab19b7a7f336e0920e0d0fbd
+SRP052882	Trophoblast stem cells (TSC) global transcriptome in stemness and differentiation conditions after treatment with PF1-3	mouse	7	placenta	e3e93c451acfe3728add7b43f7f7a825d6609fb65ec5a552e17a9ec27edac66f
+SRP055206	Gene expression differences in mouse placenta tissue bewteen wild-type and Zfp36l3 knockout mice	mouse	17	placenta	e54ab6f4896784abbd8129a60e04897d266a93ec6bfc01b38d4e368a62012aae
+SRP199374	RNA sequencing of mouse placenta in control and protein restricted pregnancies	mouse	40	placenta	e785eb023ec3e52bd8e2a02fad691855e5aca7ac777737613dd17c5550aeaff8
+SRP053433	Combining ChIP-Seq and RNA-Seq data in early placental development to study trophoblast invasion [RNA-Seq]	mouse	12	placenta	ec644a126984ea266f9e21ee851c1cbb29ff0af8fc645d1446b5fb8d344fbcee
+SRP183514	Usp22 controls multiple signaling pathways that are essential for vasculature formation in the mouse placenta	mouse	5	placenta	f50d984f7d62168e0ca1ddaba408c46659292d2ef2352f5de9fb9747d034a6b8
+SRP180143	Inhibition of Phosphoinositide-3-kinase signaling promotes the stem cell state of trophoblast	mouse	12	placenta	f823d9326e4519d810846a8ac173506befcc95f946f7369b3fb67f9c08fe6639
+SRP095851	Defects in dosage compensation impact global gene regulation in the mouse trophoblast	mouse	21	placenta	f8df454d16b745fec5658bb5663c9411fe516db4d13e8e5b85b2bc5f4906ed80
+SRP183456	Fetal and trophoblast PI3K p110a have distinct roles in regulating resource supply to the growing fetus	mouse	9	placenta	fabd9d5ca4e13d74e8c2d2d8ce3fa05a09360c223c583710453d041d1089cfca
+SRP119529	Esrrb plays an important role in maintaining self-renewal of trophoblast stem cells (TSCs) and reprogramming somatic cells to induced TSCs [RNA-Seq]	mouse	6	placenta	fe5be743354ebeae3c4b735f14427779f288b1beb622773f256d5a662f9d35f7
+ERP105575	Placental chemokine compartmentalisation is essential for effective embryonic macrophage development	mouse	14	placenta	ff17acfb5343bd4e8210cd882597f0db046eea5fbc61563691a15d37f1e1f91d
+SRP101942	Genome-wide Screen for Differentially Methylated Long Noncoding RNAs identifies Esrp2 and lncRNA Esrp2-as Regulated by Enhancer DNA Methylation with Prognostic Relevance for Human Breast Cancer	mouse	21	rbp	0d9d5d38722f41961e9e00d72a2aa63b3df1918d29fb8c2f3f276a0442bd2fc6
+SRP102027	RbFox1-Nestin hippocampus	mouse	6	rbp	0e6f1d9c55a0fa81900272c1718c8d35e3cfe909898dc6748ca89bf2cdb428a6
+SRP062613	Mus musculus endothelium RNA-Seq with Nova2 KDs	mouse	5	rbp	0efdefa29e3bb59154d88a652d95f9d3afacfc5861239bcdcf8c6c50e1e5d1f4
+SRP143519	RNA sequencing of SRSF3 depleted pluripotent cells	mouse	4	rbp	1d7a9d95b90f49aa01227b54276c4c7e72fa31ef43955a1af01d1e537358d477
+SRP128054	RBFOX splicing factors promote neuronal maturation and axon initial segment assembly	mouse	12	rbp	2a767fb6df59bfe6ec6b80332ffca0246fa3a980a85c9491b22c7c910e353815
+SRP048521	Functional Antagonism Between CELF and Mbnl Proteins in Cytoplasm and Nucleus [muscle]	mouse	18	rbp	32dcff086495b4cd735f42dc6cc2831925486718d51329cf9842f557ce0d79f6
+SRP124759	Rbm20 knockout mouse RNA-sequencing reads	mouse	6	rbp	3858a3d1d0331a66b2aef6bc00faff73e7dbd5dbb2d99425f00785a6fc214bd4
+DRP003847	RNA sequencing of Srsf2 P95H conditional knock-in mice	mouse	37	rbp	3e279b7ce5e0e8b769e582c25a446e47162e6fc2f222b3f42e61e57529c1043f
+SRP036863	Rbfox2 controls autoregulation in RNA binding protein networks	mouse	10	rbp	4637f40cc120fdcad8e6e9c6a003769dfa401f6b0f45e7280089628a56660c38
+SRP082172	Neonatal cardiac dysfunction and transcriptome changes caused by the absence of Celf1	mouse	5	rbp	49e959605a8d2eb663ce2ab7f48fbf86a9e7e0f187fbcaaee963296805904f3e
+SRP175008	Axonogenesis is coordinated by alternative splicing programming and splicing regulator PTBP2	mouse	6	rbp	62a8e45c225a9913fdfe62e51072c53146aa4aab743dff80c76acdc9157fcf4f
+SRP100429	The nuclear matrix associating protein HNRNPU functions as a key regulator of 3D genome architecture [RNA-Seq]	mouse	4	rbp	655e8055a6edb169ebf4273a2e35327a43f8330ba3ac8a19b626e2f9fa308de0
+SRP120160	DOWNREGULATION OF SPLICING REGULATOR RBFOX1 COMPROMISES VISUAL DEPTH PERCEPTION	mouse	6	rbp	6ddb0ee01a0b64201383e5047d9604de2de94aa3baeeb4b900bb321434637619
+SRP053095	The PTBP1-associated long noncoding RNA Pnky regulates embryonic and postnatal neural stem cells	mouse	6	rbp	71523512225feb77323f3ba49531e7e578ec810ad8bc83ce152df8026f683c0e
+SRP186994	Neural crest-specific deletion of splicing factor Rbfox2 leads to craniofacial abnormalities including cleft palate	mouse	6	rbp	74720cb37f6e2944e0897ff4b7c5c43aa51c2fed9a42153cd6946f7ef8aeba29
+SRP124501	RNA-seq (Nova2-cKO, Nova2-KO, Nova2.Ptbp2-dKO)	mouse	30	rbp	774a38dc182e6650735e74bceeb3e46d1309d162542077cd2091855898367a9d
+SRP161805	Rbfox1 mediates cell-type specific splicing in cortical interneurons	mouse	23	rbp	794ea53af7814cbe518cb5e73a59ed264bfbfc1d4b350082da5ca560b5680890
+SRP014858	CELF4 wt and knockout transcriptome by localization to hippocampal CA1 cell body or neuropil	mouse	12	rbp	82fcf3337d3a21b41d0438fe77bd170a53c8ef51114969401c027a9587b36b6b
+SRP062242	Gene expression profiling of neurons with Rbfox1 and Rbfox3 knockdown and rescue with cytoplasmic or nuclear Rbfox1 isoform [RNA-seq]	mouse	8	rbp	848ec098c7722b9e1e3a34640174a738f8fb32f327a4d8b60b1488210f5649cc
+SRP061311	Splicing analyses of 46C mESCs following PTBP depletion	mouse	9	rbp	8cb4e98b97d38876333a2a762ad058965ffef85adbae2731d2a37d8cf1640300
+SRP111398	The RNA binding protein PTBP1 is necessary for B cell selection in germinal centres	mouse	16	rbp	8e0aff251e82a5d36433e2dc9f16f06c4c91aa133f85b2790506226d4eff74f1
+SRP072838	QKI's function in neural stem cells (NSCs) and pre-malignant NSCs (PM-NSCs) and transcriptome of Nestin-CreERT2 PtenLoxP/LoxP p53LoxP/LoxP QKILoxP/LoxP (QPP) mouse glioblastoma	mouse	32	rbp	903abfb6f196fb8fdd64d425241b8a73322cae6ce31026d0be7e5096d7e02da2
+SRP059295	RNAseq in E18.5 wild-type, Nova2-KO, and Nova1-KO mouse cortex and mid- and hind-brain	mouse	18	rbp	992f6c6895e67142e3ea523fe94847bc28a22f120294347f7d5d5d7a5b89a3ea
+SRP040588	Regulation of the mouse heart transcriptome by Celf1	mouse	20	rbp	9f96ad73fab7667b246bfa815285b8cf1010da0694bd800c47e45fcd4a99b45c
+SRP097755	Transcriptome QKI-deficient oligodendrocytes	mouse	6	rbp	a2639ab0e0cda17a23ba9043ef0c91fcb1da8f28cd9a0789e6d2d1a4987f384f
+SRP042215	RBFox2 regulates a broad RNA program and is required for genome-wide targeting of polycomb complex	mouse	32	rbp	a2c6215b5ef989e685e0077b544b8254444ce1e9608dc025a46f4108ff38c166
+SRP048523	Functional Antagonism Between CELF and Mbnl Proteins in Cytoplasm and Nucleus [hearts]	mouse	15	rbp	ab4d1543211c517505278e7ca055657707aeaf7d8077acc48c70ac0bb4269560
+SRP219874	Rbfox1 up-regulation impairs BDNF-dependent hippocampal LTP by dysregulating TrkB isoform expression levels.	mouse	6	rbp	aceacbdc2512fb6d509c5709aa98b6966a74d40225093b8b6f874e0b9452d314
+SRP056267	ESRP2 Regulates A Conserved And Cell-Type-Specific Splicing Program to Support Postnatal Liver Maturation	mouse	7	rbp	b002aca8d504356596c3f7d0b546c39fd9306417f71cf5dfaa5af5de2bc56b4d
+SRP094495	ESRP1 mutations cause hearing loss due to defects in alternative splicing that disrupt cochlear development	mouse	12	rbp	b8220095f45756df38fad7014ac552da3481e23f1fb935838bc8e0472da1a578
+SRP170949	RNA-Seq analysis of SRSF3 KO hearts compared to controls and iCLIP analysis of SRSF3 binding profile in neonatal cardiomyocytes	mouse	24	rbp	bb2f09c47044124b0a61488bb63e866f2e2e0c0ad41df107706538d5ad9b2980
+SRP061227	Splicing analyses of 46C mNPCs following PTBP depletion	mouse	8	rbp	d7432d12577d22bbdd943ff63d4cfb98ff111bd279b2859746d8b25b0c34f434
+SRP041098	RBFOX2, MBNL1 and CELF1 RNA Bind-n-seq	mouse	8	rbp	dfbc56e3dc98a702cb113002bba6710cad13652f357c7b6c2c21e408aaeef680
+SRP071653	Ptbp2 controls an alternative splicing network required for cell communication during spermatogenesis [RNA-Seq]	mouse	8	rbp	e7dda7498a1cd9e91c7f1e5af15e2e26905e5a936bc4bceec5883b410d46eb5e
+SRP219203	Splicing factor SRSF1 controls T cell hyperactivity and systemic autoimmunity	mouse	6	rbp	ed1a7b3da2871ced75e797be4740275d801f3da2997392514733079e90fbff72
+SRP032163	RNAseq analysis of alternative splicing in PTBP2 knockout mouse brain	mouse	6	rbp	f63625638ddc4b2d340830701b91ea87e9db10fc16e8850e067fa9e519309bac
+SRP014599	CELF4 wt and knockout transcriptome by polysome fractions	mouse	28	rbp	f7250cec09de98d33286bc9680cee859711c294900308bb817c45dd3fa27da2b
+SRP119954	Physiologic expression of Srsf2(P95H) causes myeloid expansion, impaired competitive stem cell function and initiates the myeloproliferative/myelodysplastic syndrome in vivo [RNA-seq2]	mouse	6	rbp	fd0613edee5fd98b53ee876479a89765d19055641470062b3c173a248d0a636b

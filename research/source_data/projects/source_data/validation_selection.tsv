@@ -1,0 +1,385 @@
+project	study_title	organism	n	order	theme
+SRP066489	LPS and brain inflammation	mouse	28	000124101209be42049bd7a5948af4fcecde6bb71a32a0e74433b3836d547daf	validation
+SRP169992	Unveil the transcriptional landscape at the Cryptococcus-host axis in mice and nonhuman primates	mouse	11	0003b26f216b7c2467f7f7d979b1cfd9fde0709f435593885775a9c01cb3efe9	validation
+SRP167832	The profiling of phospho-ribosomal protein S6 associated RNAs from mouse vomeronasal organ whole cell extract	mouse	12	00190bc6aa68cb45eadab1aab22048e7399adb59f55837d79e018f0d2a056f34	validation
+SRP115148	Open housing drives the expression of immune-response genes in the nasal mucosa, but not the olfactory bulb	mouse	60	0020dbc1a4efbe2c275b0dc1b838e739031113fb0e180721871904cc380ed468	validation
+SRP064194	Expression Profiling of Livers From Female FC-ob Mice and MRKO-ob Mice	mouse	8	0029d8dbeee196c1e408db89d0fb4f4d43b5aa8feb44bf87519a156a0d5bd639	validation
+SRP101880	Interplay between genome topology and gene regulation during somatic cell reprogramming [RNA-seq]	mouse	16	00305f18c5bf4bdbb826449355c4fb859488652df3bd35ea59be6e501a238194	validation
+SRP164420	Global gene expression analysis in Naive vs. ASC KO murine CD4 T cells post-activation	mouse	5	0033bba509bdd978755395b88a2fa584f242bf2c797ec2316929bc3dbddca266	validation
+ERP108889	Transcriptional activity during NuRD complex induction	mouse	24	00349495a2b7a6084c1c267f3720fe92935559343c70ec539bfe7be80141bb2f	validation
+ERP013210	RNA-seq of blood and adipose tissue from mice infected with Trypanosoma brucei	mouse	5	00381dd3527902bc0989271b33852b28bbc0b0c61a881cbde97820df58181a24	validation
+SRP223824	Mus musculus strain:129/B6 mixed Raw sequence reads	mouse	4	003b7a0d49bbcbc40824fd6c0698ba545bf0156c2c6ec7fa6ceab499568557a8	validation
+SRP082198	TET proteins regulate lineage specification and TCR-mediated expansion of iNKT cells (SMART-Seq)	mouse	21	00496a1b58b76a62cdb6cc838250fca371aa38a6e3c8efff757ef949f241dde0	validation
+SRP073797	Polycomb repressive complex 1 (PRC1) mediated regualtion of uterine stromal cells decidualization.	mouse	4	004c81d426e777b0f5442ddb179598023bd642da6a4842b87adf0a9e8420da26	validation
+SRP081203	The mechanism of restoration ovarian function using female germline stem cell	mouse	8	005181f95c92a379f05bd3c38b004ca9ba5e80a8473690058fe95ba63455275d	validation
+SRP012018	Integrative deep sequencing of the mouse lung transcriptome reveals differential expression of diverse classes of small RNAs in response to respiratory virus infection.	mouse	20	0053273577fe6686e52c654381a134a4617018e6d391af2ba46dd94b57ce17d0	validation
+SRP110495	Transcription factor activity rhythms and tissue-specific chromatin interactions explain circadian gene expression across organs	mouse	24	0053452a0a7795bfd8dc2025b7c28e61affc81af091d1819bbb89823994e201e	validation
+SRP167958	MicroRNA-31 reduces the motility of proinflammatory T helper 1 lymphocytes	mouse	4	005c9d8393d83c598367239cafde4ffc211a9cbfab6933c2099c1f673b15b7fe	validation
+SRP151721	TTseq on TX1072 during time course of DOX induction	mouse	10	005f9babfc072c86bc294aed90c13fcb974bb2cff94718c5c335fae2a75b46e2	validation
+SRP094937	RNA fate determination through co-transcriptional methylation of newely synthesized transcripts	mouse	34	0068da91891e26459ee83910273638b427793702330db5347d248e644bce9b01	validation
+SRP073480	Transcriptome analysis of normal and type 2 diabetic mouse liver	mouse	4	00698fdc0e2bab258cc11f5b7a2e54283b7dd8b9008a792f1535e69a9256dcd5	validation
+SRP152989	Interferon Regulatory Factor-8 (IRF8) Expression in Macrophages Governs an Anti-Metastatic Program in Breast Cancer	mouse	12	006d54330b6a88e0c07c05dcad894699a1fb4fc9b79d16aa09d88528fb25fc00	validation
+SRP101453	Environmental enrichment increases transcriptional and epigenetic differentiation between mouse dorsal and ventral dentate gyrus neurons	mouse	20	00792434c42a3c5990577b8c2fcbb96e8c3945cbe66f738ee82704b233fd757d	validation
+SRP017604	GSE27623: Target RNA repertoire of mouse Mili and Miwi proteins reveals piRNA biogenesis and Miwi function in spermiogenesis	mouse	14	0081cfc05954e9085024c15d4faf087be74d668bc97e12e0b61b0eb522e33835	validation
+SRP074301	The function of c-Fos in hepatocarcinogenesis	mouse	16	00854ab89db48c46f957eeb6dd33e2affe6d812cdb3a14570283d7ccf4e286a0	validation
+SRP096989	Next Generation Sequencing of splenic- and CNS-infiltrating OT-1 cells in ODC-OVA mice upon LCMV-OVA and Lm-OVA infection	mouse	18	008bcde2e0588e66def0b14d9d8f449f68c6baea4722ee57bd1b6b905248c192	validation
+SRP063662	Cells with Surface Expression of CD133highCD71low are Enriched for Colony-Forming Progenitor Cells in the Adult Murine Pancreas	mouse	5	009995f61c380a5a803537625364e50f5c6a010896f430a1bc0caf1ee2fd23d4	validation
+ERP017056	Divergence of alternative polyadenylation in mouse	mouse	34	00a14ee204fcc7687b81545c1d56ab6627492cd5d3b075c4efbfac3e688b51d8	validation
+SRP131916	Genetic and epigenetic evolution as a contributor to WT1-mutant leukemogenesis	mouse	12	00b9d1ff3a764813f5d15041834a50bb05048216cc88b3d36e0c345355c4f6b5	validation
+SRP132400	Next Generation Sequencing Provides Transcriptional Analysis for Estradiol Effects in Skeletally Immature (7-weeks old) Female WT and Estrogen Receptor Alpha Knockout Mice	mouse	11	00c8461aa64237a6d2b68f26f89e1835be5d86702bde8db7cc4bb52f1536225c	validation
+SRP094566	Sensory neurons co-opt classical immune signaling pathways to mediate chronic itch	mouse	8	00c889054f48cb01215b554a8f2c35f7662f4ff347ecb7ad9d18d812ffde4cd5	validation
+ERP106558	Transcriptome profiling of liver samples of C/EBP ?uORF mice	mouse	24	00e6f3241bf2fb71c4c9e10d25f54339e8d3a068ee9221331d0614e5791ea9d4	validation
+SRP165740	RNA-seq data from wildtype, STAT5A-knockout and STAT5B-knockout BCR/ABLp185+ transformed mouse bone marrow cell lines	mouse	9	00f51736d65226f0b6670565c9832182a466d4863971b1ed51e7764c9070e685	validation
+SRP221006	Transcriptional profiling of neurons in the midbrain of a Lhx5-TRAP (DT154) mouse line	mouse	6	010544b531b6148d0f48eb7424d07c29f7758931639cbadc62fa85252a7c8138	validation
+SRP219960	Transcriptional profiling of neurons in the thalamus of a Cbln1-TRAP (NIDA030) mouse line	mouse	6	01088923f1ba16f0a05fc8cb4aef61cef00710dec2293d1678e5e37cb55fe3db	validation
+SRP217875	Mus musculus Transcriptome or Gene expression	mouse	18	0110156292a5f8144be3ad5c694f9bc0fcc042f967d59abac85fd18613e6d89b	validation
+SRP092527	RNA-seq analysis of T cells with persistent Foxp3 transcriptional dynamics using Foxp3-Timer mice (Foxp3-Tocky)	mouse	18	01373db19e0deef7a03c27f6f6a2295fba5f5d438c04ec99953f188a7154a3fb	validation
+SRP231145	The Toxoplasma gondii virulence factor ROP16 acts in cis and trans and suppresses T cell responses [BMMC_invitro_stim_24hr]	mouse	12	013c94a40f3b6c4c012ced309dea3339a997c26962f111a9200f264115fec2c2	validation
+DRP005519	Unsuspected protein dynamics during the oocyte-to-embryo transition in mice: a mass spectrometry and RNA sequencing tandem study	mouse	32	013de68d525e0309ef91679d2a98f272b84fd0154aaf2a6137344736ae8be4db	validation
+SRP090067	Single-cell RNA-seq analysis unveils a prevalent epithelial/mesenchymal hybrid state during mouse organogenesis	mouse	31	0143fcad9911620f7910af837825af9f6f3d311bbfc8b7ac5c4946e26471ee59	validation
+SRP130256	RNAseq analysis of hematopoietic stem and progenitor cells of immunized and naive mice during Bordetella pertussis challenge	mouse	36	016165766e7c8b08987e20184d85c899efa604fe1cc7158bb4b55da3ff44789e	validation
+SRP090578	Epistasis between TIFAB and miR-146a, neighboring genes in del(5q) MDS	mouse	13	016cf22495f44211075e57cb39fa20dce8541edc662542bfbb00f7e77e8895e5	validation
+SRP163117	Transcription factor T-bet in B cells controls germinal centre polarization and antibody affinity maturation in response to malaria (RNA-seq)	mouse	12	0170fffb36bea2b8ff399fcab1cb08dd64b21fc58e985b33906ff8bceaa3ebd2	validation
+ERP022134	Abdominal Vagal Afferents Modulate the Brain Transcriptome and Behaviors Relevant to Schizophrenia	mouse	20	017476ac1b51d658cbfafc7adede1a9921309e58354ca8645e81d684bfa87c22	validation
+SRP013610	RNA-Seq of eye tissues from A/J, BALB/c, and C57BL/6 background mice	mouse	9	01884d57d9e2d505b83e02f8c7802ec794e3c9b2319fc2113576fdc1e1a3f7b4	validation
+SRP227946	Mouse KRAS minor mutation RNA-Seq	mouse	7	0189a239079bb516c56e82d232a7d05820b9bc0aa7492c42f39153883b10e10a	validation
+SRP200930	Dynamic Lineage Priming by ERK is Driven by Transcription Factor-Independent Enhancer Regulation [2h_EU]	mouse	6	019e43372822c65a5b4c0e4fd830f0e1875cf2d2447b042f972216a3bb15f6d5	validation
+SRP076671	Transcriptome analysis of mouse IgG1 memory B cell subsets	mouse	20	01a030d426fb7ffa6522e4b725bbd379dc33885313f2f2db0b4f14aaad548309	validation
+SRP077480	An essential cell cycle regulator drives chromatin condensation in maturing erythroblasts	mouse	6	01a270ff2febe0d5dfdf325138b44c8282c4316fa6da541a0c594a6e1fcdc1d4	validation
+SRP123356	Gene expression analyses of mouse mesenchymal cells, keratinocytes and induced stratified epithelial progenitor cells.	mouse	12	01a8eb795d22b781f1c72887314ae65c89ad91802a407d9b3bbf0a5311cb7678	validation
+SRP074209	Regulation of cardiac cushion endocardial cells by KLF2	mouse	8	01b389ad674d778215f311af132c976c77c2c8ff1719ffb85d60f4ca6e35ddf7	validation
+SRP162113	Characterization of ST2+ and ST2- mTh cells in helminth infection	mouse	11	01c8e05bab5aea47e590eb3b49fce7868d1d3a3d5957439f57f51267a07664a4	validation
+SRP129935	Transcriptome sequencing after injury in the proximal and distal segments	mouse	14	01d530078db98c305656e88ed9a574ab25afc38b30772e6678de6979324f133a	validation
+SRP091906	Cry2 and Fbxl3 promote circadian destruction of c-Myc	mouse	48	01e14dac54ad908df66f50e4e0cb50e7268c27b78adc0fce41db7dd334c493e3	validation
+SRP156050	Expression data from mouse bone marrow sinusoidal endothelial cells (SECs) before and after the ablation of classical dendrtic cells (cDCs)	mouse	7	01e4109bab2b40ef2d09304a8f2f4b2b09c8cc0c38ece65d63f25d4059acebab	validation
+SRP010262	Epigenetic dynamics of 5-hydroxymethylcytosine during mouse spermatogenesis	mouse	16	01e4fad33ac53ba8fad0c134f10aa93cbb0c088c4c2385cf946cf0b35a20c270	validation
+SRP178361	Striatum transcriptome analysis of Shank3 knock-out/heterozygous mice	mouse	9	01ec4ef745443ed86a63e647e26e15d16754691e3a07ab5488392b7b97dcb741	validation
+SRP132184	Lung transcriptomes of wild type, -arrestin 1 -/-, and  -arrestin 2 -/- mice exposed to normoxia or chronic hypoxia	mouse	18	01ed58a2dacb08d5790052f00b8d5c1d8f42e6fded0eb3310d9f7a06e9e078e6	validation
+SRP197113	To investigate whether recover DNMT3A expression permitted adult beta cell of RapKO establishing proper transcriptome	mouse	6	02025e71ef90c78dd193e61cc2bf3663e7aeac32ba180b2312d2f38bef52b3ba	validation
+SRP174478	Disruption of FBXL5-mediated cellular iron homeostasis promotes liver carcinogenesis	mouse	22	0202918c2e12f012bec3eac19bc106be84183f647a3fde6555c0da907f784d84	validation
+SRP014437	Site-specific silencing of regulatory elements as a mechanism of X-inactivation	mouse	12	020d72ffe99b554eaa2b2b73fa6b15c82fe22c618dfb28d3a796db3d9cfdcdb9	validation
+SRP064574	Genetic code expansion in stable cell lines enables encoded chromatin modification	mouse	40	02117c34ffea1ca9b8efcabe40a1007c9d126be9ace328f3ef54bb9a8e4ab715	validation
+SRP151503	Analysis of the IFNgamma induced pathways  in murine macrophages	mouse	12	02118060ac86a36f46ab6fd91bbaa1434107cf27817b9f65bde6c3c32c43d2d6	validation
+SRP044043	Identification of epigenetic barrier that prevents reprogramming in somatic cell nuclear transfer	mouse	14	0215c95418736581c2ad4fd688da52294c3e2ff8c93d35bf88afe92c3f403675	validation
+SRP119258	Type I interferon signaling attenuates regulatory T cell function in viral infection and in the tumor microenvironment	mouse	8	021b6028539d746df98ead2b404181e591eab6c912240bc27c947102ee1d3aa0	validation
+SRP046218	Temporal RNA-seq expression profiling of Sox17-medaited XEN conversion of ESCs	mouse	9	021ce8b41ee921aa3ab9a744159ae8b306462d2f98acc274aced2b6fe66adeb3	validation
+SRP014484	Differences in CTCF binding site sequence are associated with unique regulatory and functional trends during embryonic stem cell differentiation [RNA-Seq]	mouse	4	021f6b7f76d700ef91909b4a29dba915c6b5cc3ec047a3af81cce28419ea27be	validation
+SRP158796	STAT2 Signaling Regulates Macrophage Phenotype during Influenza and Bacterial Super-infection	mouse	8	0220ddb6c1f5096da4a58831a982e31b012a999e9631bfedcaad6383d220e280	validation
+SRP045525	DMRT6 coordinates the transition between mitotic and meiotic developmental programs during mamalian spermatogenesis	mouse	6	022352d6e385ef222cffc3b957413766a9051100255181dbea524b1ac062b4ae	validation
+SRP173280	Next generation sequencing facilitates lineage identity of RA-induced and RA/CHIR-induced ESCs	mouse	33	0223d62aa7756af0267ef8f811c3743fe89bc0c8013a78604e547c6fded27c86	validation
+SRP096702	Comprehensive analysis of genome-wide transcriptome modification during neuronal differentiation of mouse embryonic stem cells by all-trans retinoic acid	mouse	4	023f3ede929bd78bf0542f3f05307ea4ec35487e96147999a8d7ec823bba38ae	validation
+SRP072073	Transforming growth factor- and Notch ligands act as opposing environmental cues in the plasticity of type 3 innate lymphoid cells	mouse	5	0240e4d1adbaab160c8e2900d9d2b7631408fbb91f7d4d880a1680daf65f6491	validation
+SRP145494	Gene expression profile of T cell after TCR stimulation with or without PD-1 engagement	mouse	48	02465d539b9bcfa2363b218ddc4431743f5eaed5d26f290985400de7add6231a	validation
+SRP153374	SAP97 Regulates Behavior and Expression of Schizophrenia Risk Enriched Gene Sets in Mouse Hippocampus	mouse	8	024a2b99635d7fa18a1e8a35c4c0c9d45aa3eb78ae3e8f6177567c5f0aa5eeda	validation
+ERP104645	RNA-seq of murine CD4 T cells after pentanoate treatment compared to untreated control	mouse	6	025bbf4ca1e5b9bb213bc4e316b34727774f8700215745d55f25fd702a63066e	validation
+SRP014717	Next-generation sequencing facilitates quantitative analysis of wild type and Bmp4f/f;Wnt1Cre tooth mesenchyme transcriptomes	mouse	4	0267beecd6cc885b00b87d4178b1ff9d60e6de4dd18aaeeff59b5b39d9e53ff4	validation
+SRP174472	8-OxoG in GC-rich Sp1 binding sites enhances gene transcription during adipose tissue development in juvenile mice [RNA-Seq]	mouse	4	027f3f06eb36603bcd280dc6ad48d074e34b45c8fca1ac78cc7346581f2a0565	validation
+SRP115010	High-Resolution Dissection of Conducive Somatic Cell Reprogramming to Nave Ground State Pluripotency in Mbd3/NuRD and Gatad2a/NuRD Depleted Systems [RNA-Seq]	mouse	43	028f1d2f915c266b579b2a6105bb947e5d77ee776a8cb7bcd7d41669074b8512	validation
+SRP090397	Mus musculus strain:C57Bl/6 Transcriptome or Gene expression	mouse	24	0298def7efa552f3e72d921566ecdebf8a1de1ea0b94852475b656185f674634	validation
+SRP112885	The neuropeptide Neuromedin U stimulates innate lymphoid cells and promotes type 2 inflammation [ILC2 and ILC3]	mouse	18	02a619a37c66ff47c089dd587cf23863164897d8c5dd7fc94cc673a08815ac47	validation
+SRP217127	Mechanical sensing protein PIEZO1 regulates bone homeostasis via osteoblast-osteoclast crosstalk	mouse	8	02b5ef59aa99d3095a63e7aa1876a4c1ca9f886279d5f8942670064d02f45554	validation
+SRP072227	Germline loss of PKM2 promotes metabolic distress and hepatocellular carcinoma	mouse	6	02b6896cd6f033a9d692f627ecd98d219e9d3590ab550eb27fdaa7b16f1da7dd	validation
+SRP213107	Transcriptome analysis in individual mouse blastocyst with Xist deletion	mouse	18	02c20fa5209da20d35c14101a4c1fc37d92c434a4193d745330b41517e55c426	validation
+SRP119595	Quantitative Transcriptome Analysis of T cells stimulated with STING ligands	mouse	10	02cb07e84194d1f315a43dcc0353003133b7add754e9516ebf08e37bd7d03b52	validation
+SRP075694	CPEB4 prevents hepatic steatosis [RNA-Seq]	mouse	8	02d168dc6159d9668c4f2919933b0d29ea3a7bc9b798283ff3cc6f567ae426df	validation
+SRP091381	Systematic identification and comparison of expressed profiles of lncRNAs and circRNAs in male and female germline stem cells	mouse	6	02d5c73e08ea8170bde4c4fb2f9729595897f082867d29fed23b186b83d8940c	validation
+SRP170677	Lin28 expression affect embryonic lung development	mouse	34	02d7dea4cc482db54d26b5f3dd420a0a38773e29a0ea3e9120df70d352c0f73a	validation
+SRP185821	Critical role of the fibroblast growth factor signalling pathway in Ewing's sarcoma octamer binding transcription factor 4 mediated cell proliferation and tumorigenesis	mouse	6	02db003ce507174cca68061d37db8a9176f9f0cabe974ebf524fefdadd5a0869	validation
+SRP053008	Identification and Expression Patterns of Novel Long Non-Coding RNAs in Neural Progenitors of the Developing Mammalian Cortex	mouse	27	02e5027ece86fbbc926d23df1b9bb3d99f20510e1a1563daf28d9e67031609a2	validation
+SRP182837	RNA sequencing and small RNA sequencing in WT and mir-138 DKO CAD cell lines	mouse	28	02e84554349321e6f91fc0bc364465e2be4182a7d78f4d746e1145621424c8bb	validation
+SRP152919	DUSP10 constrains innate IL-33-mediated cytokine production in ST2hi memory-type pathogenic Th2 cells	mouse	3	02e9b0e77d0bdc950d372d37223536c01f9e21bdbdf49dd6dd0611593fcf37ab	validation
+SRP076586	POLRMT regulates the switch between replication-primer formation and gene expression of mammalian mtDNA	mouse	6	02ed510dfffa0ffe1092a6e86b15d33890b3365e4d897e2d28c82481e00b21e8	validation
+SRP071773	Regulation of T-cell receptor signaling induced gene expression by the zinc finger transcription factor Ikaros.	mouse	10	02fa002a8557ea7b9e1e54e939047aa9ab2dd964251add3047b68836d8deaafe	validation
+SRP143632	Huntington BACHDxNG2 study	mouse	9	030caf7c9db6f9d96c7b70bc995065604d2264591d94f6d453b03838e8b721ae	validation
+SRP096328	Cell cycle dynamics and complement expression distinguishes mature hematopoietic subsets arising from hemogenic endothelium	mouse	12	030df7413917a24b54a7b1ae43d6ac47a8e718512d5f57959f6cb686b172e244	validation
+SRP081333	Mus musculus Transcriptome or Gene expression	mouse	9	0315e05e4968c45943af7c4d9864c97eb2b570d2c62a57282c84b37279ec159e	validation
+SRP076421	Disruption of the ATXN1-CIC complex causes a spectrum of neurobehavioral phenotypes in mice and humans	mouse	8	032cf760bfb010f86830b377e56434f429bff4b992b6e20fa86e6e8ca99a9e83	validation
+SRP131248	RNA-Guided Transcriptional Silencing In Vivo with S. aureus CRISPR-Cas9 Repressors	mouse	28	033c05c47316f5464791b6bbe6e0a4cbfcf50834de6ce18e9a14112be31359a5	validation
+DRP002669	Analysis of posttranscriptional mechanisms in innate immunity.	mouse	8	034027f0387a348d56189f92d9ee966764697268d737b5d0fb2fdcd60616b4a2	validation
+SRP155370	Differential gene expression of TLR7 overexpressing inflammatory hemophagocytes, Ly6Chi Monocytes, and Red Pulp Macrophages	mouse	30	03450fefd500396b457314a0c346f9d70ca24decff19bedb564862c7375dc419	validation
+SRP119473	Polycomb Repressive Complex 2 methylates Elongin A to regulate transcripiton [RNA-seq]	mouse	28	03483b9b7e07000dfa23263bb917290722e72dd57c44ea9eaf1b895f8044ccd8	validation
+SRP050542	The effect of Ezh2 knockdown in high-grade glioma	mouse	11	034a6eb51944af36c1f580599401f8f1b959faaa6fcfa4ecdcefb1813c8eceb7	validation
+SRP187108	RNA-seq of microglia isolated from the hippocampi of young and aged mice	mouse	16	0352626270f7c350dbd606c5dbb0abe2d71a17016f91e740a9d08f6f187bcbdc	validation
+SRP223261	Cohesin Members Stag1 and Stag2 Display Distinct Roles in Chromatin Accessibility and Topological Control of HSC Self-Renewal and Differentiation [RNA_3populations_LSK_GMP_CFUE]	mouse	21	0356ab401d370236eb00f1dd4a577103f99ce5f1587f9ccd4fa1cf85bc2f7d5a	validation
+SRP139827	Comparative Transcriptomic Analysis of Dermal Wound Healing Reveals De Novo Skeletal Muscle Regeneration in Acomys cahirinus	mouse	11	0357e402e9b208ee6e012fa4f4e415c3f333e67e35d6ecaff7cfecdff29be929	validation
+SRP125052	In vivo nuclear capture and molecular profiling identifies Gmeb1 as a transcriptional regulator essential for dopamine neuron function	mouse	8	0366ac9f1a5652c9396315b7a55374da8a72eebabab17a679ee7ffb39e846de5	validation
+SRP036866	Serpinb3a contributes to early skin inflammation following allergen exposure	mouse	12	0368f8bd62b3ace4e0603454821a68d9fe6b3aea52ee37b2287da17a8891e1bd	validation
+SRP073223	Characterization of piRNAs across postnatal development in mouse brain	mouse	18	036c63aa14526bd0f66b1441ae0b23fcaabbf5374bffa29ebba5eb1c60109233	validation
+ERP107429	Transcriptomics and transposon mutagenesis identify multiple in vivo mechanisms of resistance to the FGFR inhibitor AZD4547	mouse	43	036df3af462fcc1e6dac02c87e2e26879273347e161759d38c178fb0dc970c79	validation
+SRP130963	Males undergo a transient X-chromosome inactivation-like state at the onset of nave cell differentiation	mouse	45	037d1c4eb61884f9975b89cc27fb0954c750ac668c658d930b164723421cc250	validation
+SRP199573	Short-chain fatty acids improve post-stroke recovery via immunological mechanisms.	mouse	6	0383784e05aad6e0be2ee72fed484d8c718c02a89636c7c0be85af9a2706386b	validation
+SRP070963	Next Generation Sequencing Facilitates Comparison of Long-Term Cultured Nephron Progenitor Cells with Their Cognate Primary Cells	mouse	29	038badb792f49c113005232213f24e8bcc29efb8329e0211fcfd4a746aa5aff5	validation
+SRP201214	5-hydroxymethylcytosine and gene activity in mouse intestinal differentiation (RNA-Seq).	mouse	8	0391240b19378f87e549a0e32383481c2c83b18ba0ca6757452edee4a3f0cd8c	validation
+SRP069975	Effects of Lin28a overexpression on gene expression changes during culturing neural stem cells (NSCs) derived from mouse embryonic ventral midbrain (VM)	mouse	4	039d598167ad639317032e2945beae1eaec5a41ccf4cf9621a6752fbcc8bc8c4	validation
+SRP150058	The lncRNA locus Handsdown regulates cardiac gene programs and is essential for early mouse development	mouse	31	039f813b93f18f4650caf0ad49d05d11d71d8ff9198e5d5686f470318bca5b31	validation
+DRP005399	Comparative analysis demonstrates cell type-specific conservation of SOX9 targets between mouse and chicken	mouse	9	03a2426b5d630d19ef80e069719dea46932e4b1e744f9e99a946871fb94efd7a	validation
+SRP110058	Apelin absence in endothelial cells	mouse	13	03b07157ae6d881745ce37c6f5478ffffa7ed14fcfd451c8a8f4be4d7f4ef2d8	validation
+SRP028748	Characterization of transcriptome dynamics in response to contact with host cells. Phase II In Vivo.	mouse	20	03b7063e92519bb29a074c32c4f9bb799f6a20db036364cd0589a78195ac56ae	validation
+SRP220401	Establishment of chronic typhoid infection in a mouse carriage model involves a Type 2 immune shift and T and B cell recruitment to the gallbladder	mouse	13	03c1461582241f42d87c83878c91370b7e6ba7b986ad3a9cff423794ca581d67	validation
+SRP065537	Mitochondrial contagion induced by Parkin deficiency in Drosophila hearts and its containment by suppressing mitofusin; germline Parkin knockout mouse hearts.	mouse	9	03c456e22ba81a8e7ede6dafbe086e303456d0c9f552c880ea5bc4fad8d85a1f	validation
+SRP153242	Effect of amphetamine on the transcriptome of overactive and control mouse lines	mouse	20	03ce6e8c215babfe53a6de70ef10f93dc1bfba2d12df29b39a6a54712216713c	validation
+SRP127739	Glucocorticoid Receptor Quaternary Structure Drives Chromatin Occupancy and Transcriptional Outcome	mouse	25	03d192791cbc8908f6ec4b7fd9b67ef18da8f5aae6ff3820ea0ae77f7125de39	validation
+SRP063563	Histone arginine methyltransferase CARM1 Is Crucial for Epigenetic Regulation of Starvation-induced Autophagy	mouse	8	03db6372b1a4d8f9291e3a487c139e9751d60a28d1b43ad84c61aeebe06b2447	validation
+SRP102713	RNAseq profiling of AMCase-expressing lung epithelial cells	mouse	8	03eee37d6a5fd99dbfeaa200112916acc8cd67efd873e024f07f28a9fcb4a67d	validation
+SRP104465	SiO2 Nanoparticles Modulate The Electrical Activity Of Neuroendocrine Cells Without Exerting Genomic Effects	mouse	8	03ef0d7672e8932aa90bf5d8470e62a72aacaf1bd354971fca5cbae6f4640498	validation
+SRP147103	RNA-seq profiling of murine endothelial progenitor cells isolated from muscle of CLL- and Sham-treated mice	mouse	6	03efb50999b0a669f6ec4c78f8325bbed290aba8ba68e57de8d12ae524e70985	validation
+SRP066815	Transcriptional Profiling Of Intestine Stem Cells Populations [RNA-Seq] (mouse)	mouse	15	03f6b0b3a2d79a210141b71344b5d7ea6d2dbe3f92e3fb78e5715f9d890179b8	validation
+SRP200001	Tox reinforces the phenotype and longevity of dysfunctional T cell populations during chronic viral infection [WT vs KO +/- Tim3]	mouse	20	03f7f24c9b180ff91bf8f1b576130f7f445026bcef50d54d150addb81cc0787d	validation
+SRP065478	Snai2 and Snai3 transcriptionally regulate cellular fitness and functionality of T cell lineages through distinct gene programs	mouse	23	0401b4569ce66c27819241324885c3d7e66673e2135328306b39498bd76d95bc	validation
+ERP114368	Reduced sialylation triggers complement c3-mediated neuronal loss in aging mice	mouse	8	040600d5443dcdda24952f8a71bbe4ac4df21955f8ced9c41a57cdc078262886	validation
+SRP133880	RNA-sequencing of Adult Mouse Inner Hair Cells and Outer Hair Cells of the organ of Corti	mouse	10	04091b23a0095e957e3f2909ccd28b6904182644ca3526a680302a8a9b2aa662	validation
+SRP115425	CpG on carbon nanotubes inhibits migration of brain tumor cells while activating immune cells	mouse	24	040fc5cf58b412261c7a5b59901c1147e140163d0a01ee527c5be678fce9ff54	validation
+ERP114930	RNA-seq analyses of murine nave B-cells transduced by retroviral vectors driving expression of MYD88 L265P and SPI1 (WT or mutant) alone or in combination	mouse	6	042373f0a7ddad84b94fb8bd1e72d7a5c5696bf112e5c0c277e74ae4975a6fc7	validation
+SRP162957	Serotonin signals through a gut-liver axis to regulate hepatic steatosis	mouse	6	042482cb20dca515e8115b3c12ce3287466c63c2d2470def7b4f91668ca9507f	validation
+SRP063837	Genome-wide analysis of 6 month old hippocampal gene expression in Ogg1- and/or Mutyh-deficent mice	mouse	4	042561543a665a78f6838b5393c92a5126a0cf55e9c9d5f39f858417baaa0f77	validation
+ERP112828	Modelling the progression from TAM to ML-DS in children with Down syndrome utilizing a murine transplantation model	mouse	18	042670d48b613f637e8f0d1c2c46e87edfd7d075590a37c154b2db1d0a5b376d	validation
+SRP036028	Transcriptionally repressive histone modifying enzymes  a role in olfactory receptor expression	mouse	6	0427adbe2f925ba4e3d7548c6fa52590e67119b1879996205b35b95d18966b24	validation
+SRP101715	Transcriptome Analysis of A-CREB Expressing Satellite Cells	mouse	4	0431f04a003bcfa4b8e10ae9f7baf4d742e039ffa74cedcacc0d896443dcd176	validation
+ERP012781	Mice deficient of Myc super-enhancer region reveal a differential control mechanism between normal and pathological growth	mouse	22	0434bf577844e4b568e28b19439135d44d983033c6d8bf2d3e47644b79e74de2	validation
+ERP111481	RNA-seq of primary mouse monocytes from miR-150 knockout and Tet3 knockout mice compared to wild type controls	mouse	22	04533051bb31fedc55ef111e448cf49ac7966d93fe38b64af585e4213ec46811	validation
+SRP115915	Multiple RNA structures affect translation initiation and UGA redefinition efficiency during synthesis of selenoprotein p	mouse	12	045d501e78e780af49668e4727c09f213bf30a176b7965694a1986a7c27697e3	validation
+SRP104440	Changes in gene expression due to alpha-crystallin mutations cryaa-R49C and cryab-R120G in mutant knock-in mouse lenses	mouse	54	045ee3a94fa4b57d1c314354eeeac85cade069273c7c81ffc554a2400b7653e5	validation
+SRP036025	Temporal gene expression across osteoblastogenesis.	mouse	27	045fceaf24e874510e419c8c2d65135db1b37df9ad9996b254437708a102daec	validation
+SRP198349	RNA sequencing data describing transcriptional changes in aorta of ApoE-/- mice after alpha 7 nicotinic acetylcholine receptor (a7nAChR) stimulation.	mouse	12	046664b2c217936ed626612f251b92a2de170853da302e5f4cef119d0c5bccd1	validation
+SRP049219	Cosplicing network analysis of mammalian brain RNA-Seq data using WGCNA and Mantel correlations	mouse	60	046844a6ed81090f2a89a640f0461579eaab9595061dbb22c797791a68583f61	validation
+SRP082168	Etv2-mediated hemangiogenic fate commitment of mesoderm	mouse	7	046fad96242374a4c148af7ab34487f249621e3a0bae7502f02b64ec25851323	validation
+SRP158103	RNA-seq profiling of basal and luminal mammary cells from Foxp1-deficient and control mice	mouse	12	047a77fcf61eb1dba0264dd742a7f93d8a697e3d0ca098e4cd84ad552b6c456b	validation
+SRP116326	Naked mole rat fibroblast and iPSC transcriptome	mouse	8	0481911e4c8ded243347ddac15d684518ea419deba9f1779b672f49f7286e6c1	validation
+ERP003266	The_transcriptome_of_olfactory_sensory_neurons	mouse	12	04853512ad4faeea56ece1f0be4689dae3608a0f1da4340ac479b3cbfae941ec	validation
+SRP015811	A long noncoding RNA mediates both activation and repression of immune response genes.	mouse	4	04904ac057f00b86d775b16fedf2730467567c7c1e7b39f7c2d87f60534fcde5	validation
+SRP201744	RNA sequencing of WT and Srp72+/- LT-HSCs from aged mice	mouse	28	04947245197ea671a4a5caeaefa1c15f6f5c506c8a7aa5968f6d52878c9691dd	validation
+SRP039964	Taf7l Modulates Brown Adipose Tissue Formation	mouse	16	049c9fcb1a0dba7e1ddf2f2047148ca94788239b536e19437ec8bf830aee0d1d	validation
+SRP090476	Decreased Fgf8 gene dosage on gene expression	mouse	20	04af695f58920c7e8fc97a85a082087119fc02ca9a6bbde2f821519d1e79a176	validation
+SRP050009	RNA profiling for mouse B10+ cells and B10- B cells	mouse	4	04c315a775d1a6a294a4e9274334f12714982a7bd29717d745b86d7cf29d3954	validation
+SRP225012	The effect of modulating substratum biochemical properties on lung epithelial specification in vitro	mouse	9	04c80068ae38ce7028e9e96418c3160e8b0c90bf66de5af7da03120de888580b	validation
+SRP214771	Arctigenin attenuates diabetic kidney disease through the activation of PP2A in podocytes	mouse	23	04ce77fbfbb0184c9e574712b163a205410f7531e2489333609db8785efd7d88	validation
+SRP075350	IL-17RA signaling in oral epithelium is necessary and sufficient for protection against oropharyngeal candidiasis	mouse	15	04d6e6df8310993bbe399e45b63a5021b279f7bb4721901b92e2b5fd77840e88	validation
+SRP187828	Transcriptome analysis of erythroblastic island macrophages	mouse	6	04dc778d7a5578327577fa7f5fce6a1bb7acee2790c606fd17cb93d6976b3867	validation
+SRP170960	Bulk RNA-seq of adult homeostatic microglia from 4 brain regions	mouse	12	04e88faf00cc893f9680a895bc3c5f8114abbf577daf8e9a57a6b62fce754947	validation
+SRP061784	PATZ1 is a DNA damage responsive transcription factor that inhibits p53 function [doxorubicin treatment]	mouse	6	04e971092e3d86e4beeaad1dee994cc264d6b410375ad016bb38d2bef7665c0d	validation
+SRP017471	Chronic cocaine-regulated epigenome in mouse [RNA-Seq]	mouse	12	04f59a224b07587a1a7da5e44899466cbedc494f098b173752a853551af6d12d	validation
+SRP094101	Functional Genomic Analyses of hepatic tissue after FTO knockout	mouse	6	04faafce46367974a7fddbd9b442e244d39e10cefb1fae8c3b6d8257a2f0df1e	validation
+SRP100615	RNA-seq transcriptomics of the Atp7b-/- mouse liver at six weeks of age	mouse	6	04fb8f9c2e37f31e306f2b24505e77a2097585ce544fe85319e2348a3347d4c1	validation
+SRP191439	Gene expression profiles of Foxp3RFP (WT), Foxp3?EGFPiCre (Foxp3-deficient) and Foxp3?EGFPiCreRictor?/? (Foxp3-deficient and Rictor deficient) Treg cells.	mouse	12	05018def2681b2964e7a04569ef3fee0ee2cfd29b49f747c43cd9c0889608bf3	validation
+SRP058548	Reciprocal Regulation between the Circadian Clock and Hypoxic Signaling in Mammals	mouse	4	0506b8632803f5ebd74648bc23ea2daf7e89948ec8718c5edd57c84747dd980e	validation
+SRP173286	An RNA binding region in CTCF regulates chromatin looping and CTCF nuclear organization	mouse	4	050e8f69d55c42640b693c6dde6a0175e83b128fd56d29844e81841fbfe883b4	validation
+SRP139777	Hemeatopoietic stem cells but not multipotent progenitors drive erythropoiesis during chronic erythroid stress in EPO transgenic mice	mouse	24	050f826daf4bb4ca8e486b4680153d85b2f7201b6ac1ef399f1197dadcf4944b	validation
+SRP424976	Intrathecal delivery of AAV-NDNF ameliorates disease progression of ALS mice	mouse	6	05140b219da0a4ed40fa9fa461f78058ba81fc54a37c70b88aaf45ba00224187	validation
+SRP067084	Type I and type II interferon coordinately regulate suppressive dendritic cell fate and function during viral persistence	mouse	4	05183ef103abc4b71728f4f40e83f7a23929c593d503c4f10793cdf3cbd767e8	validation
+SRP079660	tRNA-derived small RNAs in RA induced embryonic stem cell differentiation	mouse	4	051c0d3c9d3885cf9575c8fea27bd84d82b15956a9d9d61857a562cff954c714	validation
+SRP188927	Differential gene expression in postnatal day 10 Scn1b+/+ vs. Scn1b -/- cortical layer VI	mouse	8	052bb450f5bc51e07bec59bd5f0130fbafdd077718d01d8ec982b558a04fbec1	validation
+SRP097580	Genome Wide Transcriptional Modelling of a 24hour timecourse of T-helper cell differentiation	mouse	24	05378895cfe36151c8ae077906a8a4fb8c20377f81b622e71db7e17136421119	validation
+SRP098925	A p53 super-tumor suppressor reveals a tumor suppressive p53-Ptpn14-Yap axis in pancreatic cancer	mouse	4	0546cbb607b5cbe26012a107d863f438c6d3a2d834b78ed7f272b9a383e37e16	validation
+SRP173252	Intergenerational transmission of the positive effects of physical exercise on brain and cognition	mouse	23	054cd2b3736409609b5ba34844efe41c907fbbb1a1f88246fd976e848c9c2f87	validation
+SRP100512	Post-Transcriptional Regulation of Mouse Neurogenesis by Pumilio Proteins [RNA-Seq]	mouse	15	0551464f25a3de83b0d6373608c49aea9c387086e4f44cdc3d8ea81412e5bf86	validation
+SRP149561	The 3' end processing factor PCF11 regulates gene expression based on gene size and intronic polyadenylation	mouse	18	0558297c54801eeb10f6a9eacbad6d83dbf8d740b1821f1a573f155329158cdb	validation
+SRP067527	Role of MPL expression in determining heterogeneity of leukemia-initiating capacity of chronic myelogenous leukemia stem cells	mouse	9	055a30ad29c89a3d93a68c75d1299ad189357ff0fbbe0089ef9f4cef5c9415f8	validation
+SRP062410	TGF- Tumor Suppression Through A Lethal EMT	mouse	16	055a833da569c4100ece09d92b416931a4f55d847285cc7e68a528017234a605	validation
+SRP214079	Transcriptomic analysis of Clec12A-deficient BMDCs stimulated with RIG-I agonist	mouse	24	055c4800173f9bad05a80278d0892f7cd548f71c87b22d3f702c3356c5fbd123	validation
+SRP199459	Establishment of hTERT immortalized mouse cardiosphere derived cell line	mouse	9	05902b2381d99d4130e82e646ab4958213d02f4f48559ad162a66b3753bf4c16	validation
+SRP173628	Demethylation and derepression of genomic retroelements in the skeletal muscles of aged mice	mouse	9	05969db00ae23b2b16739c24672969d05a4fccf379c9a2bb0be1767b90d36a33	validation
+SRP114764	Transcriptional changes in mouse lungs induced by house dust mite	mouse	12	059bb9724923900b5dc2790a82352ac689ba1ea6c3f6c4ebeaa7cce5619991b2	validation
+SRP059538	Age- and Obesity Induced Decline of Brown Fat Function as Consequence of Impaired miR-328 Dependent Silencing of Bace1	mouse	6	05a26f30a5f150c403f86facb85fe41696b5fe033ce8eb75d0985205dd9306fb	validation
+SRP171160	RNA sequencing on primary murine chondrocytes expressing mutant Idh1	mouse	8	05ae57f8fd2dc8bf88cb60ae5f15f48500141be229d659eb09a5065632b1d08e	validation
+SRP186066	Antagonistic interaction between Ezh2 and Arid1a coordinates dental root patterning via Cdkn2a [RNA-Seq]	mouse	8	05ae8414be1f3c087eb1bbcc20453c64f1c07a172f194cbdae1652e98f8ff789	validation
+ERP112380	RNA-seq of age-associated transcriptome changes in brown adipose tissue	mouse	12	05b83c930a948bca114712798d1f12ac61f9c9351c7e35c960c0f37aed596e8e	validation
+SRP100513	Ly6C high monocytes and their macrophage descendants regulate neutrophil function and clearance in acetaminophen-induced liver injury	mouse	7	05bb68b73edc524b0625f166a177d24c2fde8f811ff68e3ddd8e0215f797e23a	validation
+SRP216298	Glycine-Based Therapy for NAFLD	mouse	32	05c44a67d658343c3314205d2561a158081ab273054cb0e022109af21633ebc1	validation
+ERP004715	Correlating pancreatic beta cell function with their transcriptional profiles	mouse	18	05d158ee0f5961df862fad07bf8d25e20931490fec45d5022e276d2fcec23004	validation
+SRP166850	Transcriptomics and chromatin accessibility analysis of MLL-AF9 early responses in mouse bone marrow cells	mouse	34	05e126cc7f0ed9dcb9f55d916deff0811a7d46f4a42a29f0c160c759117d6f66	validation
+SRP028867	RNA-Seq global gene expression of four Dendritic cells subpopulations from lung (CD8+ and CD8- pDCs, CD103-CD11b+ and CD103+CD11b- cDCs) of influenza infected mice at four time points following infection	mouse	28	05e3bbb127d5c881a51dea706a74cc729d7bdae926ad44447285ce41563ce840	validation
+SRP164733	Dppa2 and Dppa4 directly regulate the Dux driven zygotic transcriptional program [siRNA]	mouse	9	05e815e70eb1fe5e914ef219365fd4481f647ddfcdc9883236673023789a9eb9	validation
+SRP130944	Transcriptional profiles of lung macrophage subsets in Mycobacterium Tuberculosis infection	mouse	12	05ec7760e96e8a8d945b615eb0a71389e61eb43ecd06224d13e1db5022874f48	validation
+SRP092614	mRNA expression files of spermatogonial stem cells in response to Bisphnel A	mouse	6	05fb192f7b9f51f883a585363b0dae0645b1621240ab10818a172e9abf290519	validation
+SRP214021	A LIM domain binding protein 2, LDB2, is important for HF-SC maintenance and epidermal homeostasis	mouse	4	06097e6fbb46bcda840c0bdf211b676cf98f9e3e2d5525c823f95c8289376b9f	validation
+SRP041516	Mouse ESC Transcriptome or Gene expression	mouse	8	0615c3b7948bcb84b23d3b6dd928518130791f5f5e0331067b0b3520ff4e731f	validation
+SRP110831	Identification of genes associated with TGF-beta/Smad3-mediated macrophage-myofibroblast transition (MMT) by single-cell RNA sequencing	mouse	17	0616048912b2687cd6869cff410ec505c060374dfbc2439fc5093e5237fb3149	validation
+SRP155044	Differential expression data between E15.5 outflow tracts of Gata4 G295S mutant embryos and littermate controls	mouse	10	061867726f7151f0837e4011cf77531461b855ce890021fa61c360e0b7a72fb5	validation
+SRP023473	A pseudogene lncRNA at the interface of inflammation and anti-inflammatory therapeutics	mouse	4	062bc60bffdfdd0011fd9eeb1e2db390e49307a3cae40a5cbc48e684a4011c7e	validation
+ERP114245	RNA-seq of Smarca5-deficient CD4/CD8 double-positive thymocytes isolated from 6-week mouse thymi and their comparison with wild-type and TP53-null controls.	mouse	20	063d9bda96d4a5039f9ce34de2ee84038f7ccd2fb23d4ad8103d0ce517096880	validation
+SRP127601	A CRISPR Knockout Screen Identifies Retroelement Silencing Factors in Embryonic Stem Cells	mouse	29	063e60cd5e220452b185ba086df42b11da8347800eb362a1706fb20dc8967739	validation
+SRP012155	Dynamic binding of RBPJ is determined by Notch signalling status	mouse	8	0642e277052718dcafb63dc9bafd76fb261d8f93a6405cf3ffe6a33755c013c1	validation
+SRP173724	AhR mediated changes in the murine lung dendritic cell transcriptome	mouse	36	0646ceb0ecb8337a2c01fca4c0dd965185a1def7b08e71030e81954f4bc53be5	validation
+SRP152936	The THO Complex-Dependent Posttranscriptional Control Contributes to Vascular Smooth Muscle Cell Fate Decision	mouse	4	065cc561cbad9153c24777a6d8c2bbfa9250a7692920045c72abf63180c97da9	validation
+SRP131349	Perturbation of the OGT-TET1 interaction in mouse embryonic stem cells (RNA-Seq)	mouse	8	066d5d44882a8fffa8cb75ed9923a355daaf5967810b71bcc9531ee70e89ea3d	validation
+SRP126449	Suppressive and stimulatory host processes during virus infection fate decisions	mouse	32	066e4197eea973939c2bf492b08ec4a327e61857ce351a56d31745b5e2e55a1c	validation
+DRP004930	Analysis of juvenility-associated genes (JAGs) in mouse hepatocytes and cardiomyocytes.	mouse	18	066fb673d73dd26ade9fbffaabfec888282cc57475c7c76405b01698606c6c3f	validation
+SRP056672	Transcriptome of normal colon and skin from cancer susceptible and resistant mice	mouse	7	068e497422849ade95731e543a4203086c6cfaf9bac6221210d341e43161592d	validation
+SRP029939	Whole brain transcriptional changes in the APPswe/PS1dE9 mouse model of Alzheimers disease resulting from IL-10 deficiency	mouse	20	068eafa59593b578d2f78544e7262b80fbae9a394d637f1e11244dec4dccc4e0	validation
+SRP016888	Mus musculus musculus Germ cell transcriptome	mouse	4	06995c129f1b5224702ffa399891c89f6664e5c0ac80d9c5cc977711f4be0e49	validation
+SRP093683	An environment-dependent transcriptional network regulates human microglia phenotypes	mouse	21	06ab5f9a75711690704567885c68aeaaaae971473104d78cd05db52e83da397e	validation
+SRP155949	Gene expression of 6 different mice strains	mouse	6	06add119349c309ba76ec1bdedd530fdfa14ab22267b4e699efcfe15d19096ed	validation
+SRP059337	Gene expression profiling of six MEF cell genotypes (wild type, 2SP+/-, 2SP-/-, SMAD3+/-, SMAD3-/-, and 2SP+/-; SMAD3+/-)	mouse	51	06ae1b2791e38b09ecfebb8879542ed6365c9fa0a6d6d148371d4a61ceea8d84	validation
+SRP069345	Systems analysis of high-fat diet-induced hepatic insulin resistance	mouse	9	06b7292324ee1b61e651e118a8b8e4afa1a04d97f5aa85583fe986799e53012d	validation
+SRP164677	Transcriptomic analysis of liver mRNA from TSP-1 KO and WT mice fed with normal diet or choline deficient amino acid defined diet (CDAHFD, human NASH model)	mouse	20	06bd828d91f735016c41fe857174ee07abbac8c2b1e7dc1f685808b1348d3236	validation
+SRP011983	Nascent-Seq Reveals Novel Features of Mouse Circadian Transcriptional Regulation [StrandSpe_NascentSeq]	mouse	12	06bf841dbeddcbad724418569d0a81b919f4c0aa2772dcb4044ffb4a0afead20	validation
+SRP074892	HDAC inhibitor panobinostat engages host immune defenses to promote the tumoricidal effects of trastuzumab in HER2+ tumors	mouse	16	06cffd6d3b4ab6b36c9616a4f0620ab2974d6a8360db6670e37f9287d8aec49a	validation
+SRP067243	Genome-wide landscape and functional necessity of heart enhancers	mouse	20	06d67f74fd232e8639cdd257bd161ac10f00236eb7d14ec13f82958c673b873a	validation
+SRP193335	FIN-Seq: Transcriptional profiling of specific cell types in frozen archived tissue from the human central nervous system	mouse	20	06def5aa4f53064615406318c22bf3439dc04eef37758ca6291524c772034474	validation
+SRP068460	Independent roles of switching and hypermutation in the development and persistence of B lymphocyte memory [Nurr77]	mouse	20	06dff1d2119520d44a0d8620cd04d4c7016306817cd89ba151a21aac0f6c7b58	validation
+SRP079382	The chromatin associated proteins HP1 behave as liver specific tumour suppressors in mice	mouse	9	06e4114cc5e9082f41bb9ba805c819334b3adea11be07bedebdcb3f064260f47	validation
+SRP044012	Opposing roles for the lncRNA Haunt and its genomic locus in regulating HOXA gene activation during embryonic stem cell differentiation	mouse	40	06e4a385286ba38b7b0b13a84bd01994d6da6bcab690ff686180929063ebab96	validation
+SRP076238	alphaT-catenin in restricted brain cell types and its potential connection to autism	mouse	6	06e976d5a1d739c9c7d4b7b198505dd6c5c0d1bda31a3f0778c3722d18f5b68a	validation
+SRP073385	MicroRNAs control mRNA fate by compartmentalizing mRNAs based on 3'UTR length	mouse	18	06f3f2ba8b74ef5eec52c810c4889756fb8d769fe4916f1ba3c61e89f74114af	validation
+SRP221586	RNA sequencing of Jejunum of WT and IL23 expression mice (KSR23)	mouse	10	06f60df063bf44b74b5c6f6bcbe4f730f6c3d93141ce7eac13a2b434025ae63a	validation
+SRP179486	Chemically Induced CD24+ hepatocyte-derived liver progenitor-like cells revert chronic hepatic dysfunction	mouse	4	06fd9632b200455b80def7170ec526658492f1f7f79139a269075b2c022c4cda	validation
+SRP173400	Autologous microgratf accelerates endogenous wound healing response through ERK-induced cell migration.	mouse	14	0705001ee2e855fe1907c16a0b51f2379fdaa7987fcda7e8f1511eec05ba37a1	validation
+SRP119609	RNA-Seq Profiling of Pharmacological Activation of PXR and CAR Mice	mouse	9	0713f61bcab40682bb3a51a09c520ce1baed4ffe31395377fa4ccb17eca16754	validation
+SRP190890	The long non-coding RNA Morrbid regulates CD8 T cells in response to viral infection	mouse	14	0716e8c070c4ecc0a2b610e0f1b94589f89bbaf14bddc60a5972e6a7c4fc4e48	validation
+SRP127510	RNA seq analysis of regenerating hearts from three models of successful cardiac regeneration	mouse	18	0726e75d798a5235e23ed80a8f36e9ba646e2fc233dfaeeeb40c0af4c602fed3	validation
+SRP165224	Three Transcription Factor Functions Empower Progression from Nave to Formative Pluripotency [RNA-Seq]	mouse	32	07287c8132f24755b522664afece29bc079b2f562bf7a60a9b85b3bee0bea7d3	validation
+SRP187429	Nuclear exosome targeting complex core factor Zcchc8 regulates the degradation of LINE1 RNA in early embryos and embryonic stem cells	mouse	49	0730da5a406f71623cc7226bec93621e40b9c9a554010f25630b4fafaa318e75	validation
+SRP056551	Length-dependent gene misregulation in Rett syndrome (RNA-Seq)	mouse	6	0738914a1b9422c78f86f52950ac9762c087a3d4215e4508d4f8d716c12d4866	validation
+SRP055722	IGF2BP2/IMP2 Deficient Mice Resist Obesity through enhanced translation of Ucp1 mRNA and other mRNAs encoding Mitochondrial Proteins	mouse	14	073c9ff59913c5ff2f43bbefa820d90b36c639ae7c8d2df5699f31dbc57bfeaf	validation
+SRP229353	These are male and female mus musculus mRNA expression profiles from whole liver tissue of fatp2 knock-out and wildtype mice. .	mouse	16	07552a435965958445c1fc7aecd197ddbded9829c81408ad5baa9ef6918a3209	validation
+ERP016271	Impaired spermatogenesis, muscle and erythrocyte function in U12 intron splicing-defective Zrsr1 mutant mice	mouse	18	07558a5d0cbbfbc510e5ee4d2b2a46b3f9db991ca0827177edbf05e701588dae	validation
+SRP014662	A comprehensive view of the transcriptome during development of the mouse cerebral cortex	mouse	7	075bf0f0b05871ff82cc6d61d453e913fdd70ea614e15f100c8cc60d8ec7877d	validation
+SRP074888	Transcriptome-wide mRNA alterations in Streptozotocin induced Type I diabetic mouse heart	mouse	5	075ed71cdcd4a7495cb03d2faa901323cb5de1b81f6d35808b39b69a076da30f	validation
+SRP128540	Transcriptome time course of mouse acute myeloid leukemia cells upon PU.1 restoration and knockdown	mouse	16	0766529de7e7bf647e36855ab7720f735620ccac707cc2e3256ad08fcc43b6df	validation
+SRP115108	Molecular Integration of Incretin and Glucocorticoid Action Reverses Immunometabolic Dysfunction and Obesity	mouse	30	076bd9c262258531ad52dfe68b2448f8f846338d2e22b331583f036fa062572f	validation
+SRP212008	Influence mechanical signals promotes bone anabolism via Piezo1	mouse	6	076c506d2a28ade269dbbc8c4bfee9aa83f647122e7653aaeb9db0ccdfa533e6	validation
+SRP061252	Minocycline counter regulates the global pro-inflammatory response in microglia and protects from retinal degeneration	mouse	6	077d49bebdcd709305043d184c9555fda6d01c3e2a3c619ffbc7bc640f4d3f68	validation
+SRP126004	RNA-seq analysis of cymopol and algal extracts in the intestine	mouse	15	07836da151f8e982b6312cb2faf9130918d663347c778fa5339a9d5ff4883cc8	validation
+ERP022429	Ageing liver RNAseq of C57BL/6 male mice in dietary restricted and an ad libitum diets	mouse	12	078701fe0383cf4e0fdd1c428687efb589488d1c26f5d7f6e93d966598fc86e7	validation
+SRP134208	Defects in the alternative splicing-dependent regulation of REST cause deafness - [mouse utricles].	mouse	8	0788bee24541e7df2fbd432ebd0cf6727d36709ed4c5142950342f9acca41449	validation
+SRP095450	Kmt2b conveys monovalent and bivalent H3K4me3 in spermatogonial stem cells at germline and embryonic promoters	mouse	4	078cdaeab6dcc6a6cfc84db43d3043ebe2a1beb9fb19c6662928df7c2362a977	validation
+ERP002405	Transcriptional profiling of 7SK knockdown in mouse embryonic stem cells	mouse	14	079019c394c24403902655f6a782b3124d77b5c7067688020f64b46cbcd6bf80	validation
+SRP047108	Transcriptome analyses reveal enrichment of specific lncRNAs in specific brain regions and neuronal populations	mouse	8	0795785e46a9c3b4e78fb143628b89a78cbd3675ea1e05f3e99193d72a888a3d	validation
+SRP118318	Transcriptomic Profiling of Mice with Klf5 Deletion in Context of Oncogenic Kras Expression	mouse	8	07aa09296b58e57b50c3327da0042c95c7dd19eab46c7df0c32a3e33794f6243	validation
+SRP064420	Engineered mammalian RNAi can elicit antiviral protection that negates the requirement for the interferon response	mouse	12	07ade3cb0a2354653e883883d2e2fc147e5d8ce2920f4d39c6060d4a14faca77	validation
+SRP151004	the CDP-Etn pathway accelerates mesenchymal-to-epithelial transition in somatic cell reprogramming	mouse	6	07b01c082250a5339eb7631328347d738492ac3f2347c4b088a9460820784447	validation
+SRP062779	Global microRNA expression profiling of mouse livers following ischemia-reperfusion injury at different stages. [mRNA]	mouse	3	07b1ee3c6a3c6c19c97f0c5f6a75c559a558dd366488c6748f321b8d3d0c6b6c	validation
+SRP190458	Influence of CD200R-deficiency on gene expression in primary murine neutrophils	mouse	6	07b4ef08a0481c74ab86a53622c814147234f7f82761511091e8f331f6abcf8d	validation
+SRP033508	Transcriptome-wide analyses using HITS-CLIP and RNA-Seq reveals the role of MOV10L1 in piRNA biogenesis	mouse	6	07c3dc69b0e7501d6a336a30ddcf3a976803385049fdf282ebf540c9a17d1592	validation
+SRP220535	Long-term programming of CD8 T cell immunity by perinatal exposure to stress hormone [RNA-seq]	mouse	12	07d28920dc454911ba164b19e5f7f99b14dc843ce9d1e7171a1ca55b3669053f	validation
+SRP200688	Mus musculus strain:C57BL6/J | isolate:Bone Marrow Derived Macrophages Raw sequence reads	mouse	12	07d430d2d72e2586c7b0fefb357375edff33ace00b1ce248f4b87a4aedfff6f4	validation
+SRP059885	Partial Hepatectomy Induced Long Noncoding RNA Inhibits Hepatocyte Proliferation during Liver Regeneration	mouse	24	07fa35765c15ce5557a60fa224c04edae3ebd144c360d8340a15b0d59c903690	validation
+SRP114712	Electrophilic stress induced by dimethyl itaconate regulates IkB-zeta-mediated inflammatory responses	mouse	8	08029b30bd1cb0a5c3b5dc7904195d56a502a2ebdf1140a67bfe99ae5be55685	validation
+SRP061564	Genome-wide analysis of Musashi-2 targets reveals novel functions in governing epithelial cell migration	mouse	6	0819f1d7e17a7380627c92ff71d11a2ace5b8ba7684fb957a521109466b365b3	validation
+SRP119688	Salmonella persisters undermine host immune defences during antibiotic treatment	mouse	15	081a1a2f2dd9e498cd6f78af9ba31ab661f69201eddffc90ec3fc285472a3cd9	validation
+SRP101557	Type 2 Innate Lymphoid Cells Treat and Prevent GI Tract GvHD Through Enhanced Accumulation of Myeloid Derived Suppressor Cells	mouse	6	082311f331a7e374e565ac5a581c3506f17d0041bbf602702d222031fe8f6faf	validation
+SRP113693	RNA-sequencing of stably engrafted miR-99 KD LSKs	mouse	4	08273f93a3096aafe4c163da35ea3a010be83462559031db735a1cc8751fb269	validation
+SRP092537	Efficient Mammary Gland Involution Requires c-Jun N-terminal kinase	mouse	12	083525fa58015edcdafbafc9685d0e98f3a1ea66374b6863d746873788e8d5ca	validation
+SRP133954	Lens epithelial cell transcriptome reprogramming at 24 hours post cataract surgery	mouse	6	0855eb0149406246e6eae97ce8ad74ec799bd1b9f0d8b13642cf29cab62634f0	validation
+SRP091793	Mechanism of Induction of Mouse Breast Cancer by Non-coding Heterochromatic RNAs	mouse	8	0855fabdba3e0cd4898c8ad540b7060616b5f0eae92bf823b56e9ad71f4c49a8	validation
+SRP109830	Loss of a mammalian circular RNA locus causes miRNA deregulation and affects brain function [rRNA-depleted RNA-Seq]	mouse	24	08566b9fe01c6b939c7b8bdbc05b380bf41e08b14fcc1c73028508357405ed54	validation
+SRP061544	Regulatory T cells from colonic lamina propria [RNA-Seq]	mouse	6	086767c92b9a0c74e8312e8df9a39abb2d5350b41f6656e63204b333161c4a8f	validation
+SRP072836	Determine the function of lncBATE10 in brown and white adipocyte culture	mouse	6	0878f341b80e436ce6ee87094285b70dfccf9c16bc486a0f60905011721cd247	validation
+SRP163662	Altered binding of tumor antigenic peptides to MHC class I affects CD8 T cell effector responses	mouse	4	087d74892332de2d817b8f092d5e8a109ebaab753ae7c86ac02a924562a492df	validation
+SRP039628	Bmi1 defines long-term adult cardiac stem cells in heart homeostasis and repair	mouse	12	0889643c0baaeea6278066212f26fa49bfd0c6e06ce4dc4e97e70f48f82f54a4	validation
+SRP096162	Mouse melanocytic Transcriptome	mouse	12	089bf6572d1c49337eff6982e84ce7c7321ab3c2d8f13d35cb002cdb8be4dd58	validation
+ERP108769	Effect of MHC II expression in pro-B cells: F6 leukaemic cell line	mouse	6	08acfc3e171392a3df68aa5a20decb7df7a4265db36b1ed9cfd55a7f95e932cc	validation
+SRP049189	Transcription Factors GATA4 and HNF4A Control Distinct Aspects of Intestinal Homeostasis in Conjunction With the Transcription Factor CDX2	mouse	4	08af202508e1dec56c7a4394960e34e6cc2bc69308f3a9832799dbf64ff75a3d	validation
+SRP091788	Lipocalin-2 protects the brain during inflammatory conditions	mouse	16	08bb91555232b3bc5e541894febd4ee404352faafd1899be2a63a2f2d4cdad5c	validation
+SRP187466	Precise small molecule cleavage of a r(CUG) repeat expansion in a myotonic dystrophy mouse model	mouse	14	08bba0033edc4f8435953fd70e2d40444799478376fcb38e2bcebf4480b49d3c	validation
+SRP042067	Mus musculus domesticus strain:C57BL/6J Transcriptome or Gene expression	mouse	6	08ccbe867639b804af4457fb433c6fdcc497d24e3d09d290211448585e5c01e2	validation
+SRP119756	Reduced ER stress-mediated autophagy is required for leptin alleviating inflammation in adipose tissue	mouse	3	08cfbdb7e012bb9ad51281ffaaf1caad3820e5c725fdfef80352c76529ee8b8e	validation
+SRP101360	Effect of glucocorticoid steroid regimens on murine dystrophic muscle	mouse	15	08e0cefdd39d3d740126457d8d8e85a074f7f9164f860068c1aa5f773e8f5d20	validation
+SRP055528	Spatially heterogeneous choroid plexus transcriptomes encode positional identity and contribute to regional cerebrospinal fluid production	mouse	13	08e3217a82fba892ce30035beff079353c51057874939c8165ab7e13997193bb	validation
+SRP059196	Metabolic Regulation of Gene Expression by Histone Lysine -hydroxybutyrylation [RNA-seq]	mouse	10	08e480ecd8b64317134b31b777b789a505f8bd9410dd3a50dc04af41ddca3fb1	validation
+SRP045896	Transcriptional profiling of mouse B cell terminal differentiation defines a signature for antibody-secreting plasma cells	mouse	31	08e71c8644e7dec02f4013f25e3129621d66a5021b1ccb8903eb902657da07c7	validation
+SRP165625	Alterations in CD300f immunoreceptor are associated to depressive disorder in mice	mouse	14	08ed433056a66ec9092d979c94324f22691b2342e05c9a01196df7bd1443eaec	validation
+SRP173935	Expansion of bacteriophages during disease worsens intestinal inflammation and colitis	mouse	9	090b8c8a6090726f93b2062e32c8bf37d2ffbef1c8014516ff1eebd172b9bf58	validation
+SRP072996	RNA-seq of Lmnb1-/- and Lmnb1+/- olfactory lineages	mouse	4	0921e7c106aaa97559e3e4d0bcc826d479e7f56c0e01792ef075b87ea3354abc	validation
+SRP125759	Pulmonary Macrophage Transcriptome Sequencing from Mice Immunized against Cryptococcosis	mouse	21	0923a0c8099d717c0f6c13968d61c68451ae79c7f6b8c87da5ede7e90950858a	validation
+SRP144754	Protective role of oleic acid in angiotensin II-induced cardiac remodeling	mouse	15	0927b8d36e9d36fc43c8733fd81f426f2e9bac833b0091be1c51609865c7f18b	validation
+SRP072189	LncRNA expression profiling of the early mesoderm reveals LncCPR as a novel regulator of cardiogenesis in mice	mouse	36	09291b9aecde6cbc813611d615cb6b5f24345017a931d20c4c974f9c01eb840c	validation
+SRP193096	Gene expression changes in Neil1, Neil2 and Apex1 single knockout mouse embryonic stem cells prior and during embryoid body differentiation	mouse	33	0932b5357d4674cbdc494bcaab54c346de6b98c6eb6659e8d3da936d98ea2fae	validation
+SRP012297	Transcriptome analysis of the livers from mice that had been fed water-soluble extract of Pacific Krill	mouse	16	094036b70903bf2741ab0fc5f79f8329411f9907ee4c15b2a7a3977fc6254c3a	validation
+SRP106914	Combining RNA-Seq and Somatic CRISPR Mutagenesis to Study Mouse Neural Development in vivo	mouse	22	0948bfdff27f39a32575743728dc078d42e5be659d6c63a2d038f63cb06f74cd	validation
+SRP136624	RNA sequencing data	mouse	6	0948dafa796d27f91c537317bf42f12cacb9b2db35f2a0a9acab2d50a9b603db	validation
+SRP020638	Definition of the fibroblast SRF-mediated immediate-early transcriptional response	mouse	12	094ca865aa22ed8764a723d821050f227e96696c7a715fb5c541b9b0e7217823	validation
+SRP156542	Transcriptome profiling reveal the effect of Sutent in the mice adipose tissues and livers	mouse	16	094e63665606cce297854b9986ce4916f81d23d60526badb652f0853e0163981	validation
+SRP062819	Identification of a portal vessel-associated fetal liver hematopoietic stem cell niche	mouse	4	0955733dffd44ba7eb2fd23b022f4f381344d97e9d33018cc2a5f590cc27ad6a	validation
+SRP185443	Intestinal epithelial deletion of the glucocorticoid receptor NR3C1 alters expression of inflammatory mediators and barrier function	mouse	12	095b5fb1b9bc70dd1a4d45fd30d5528648a57fd6bde1f108510c2ceae333e2f6	validation
+SRP093285	DHX9 suppresses spurious RNA processing defects originating from the Alu invasion of the human genome [XL8 DHX9 FLASH CLIP-seq]	mouse	4	09725853c51fa8b8dbe687fd23e014a702b4872fd890fb887c121aba020f5354	validation
+SRP041599	Detained introns are novel, widespread class of posttranscriptionally-spliced introns	mouse	9	09770b0f05257f85c01109d5d29126ef1743f4fa444ee6e1a6787a738d0520ed	validation
+ERP022186	Elevated expression of the H3K36me2 demethylase Kdm8/Jmjd5, a direct Miz1 target gene causes prolonged postnatal Schwann cell proliferation in the murine Miz1?POZ neuropathy	mouse	8	097e79bfeefcbe578347bcbf87c37ffabca726148e0fbad8b01a4af992561b71	validation
+SRP019780	Integration of genome-wide approaches identifies lncRNAs of adult neural stem cells and their progeny in vivo [RNA-seq]	mouse	10	097fdaa05672f1becf777670c9bc3008861c75626aee02afc1bea107048274ad	validation
+SRP132932	Germinal Center B cell transcriptional profiles in Mef2b mouse models	mouse	26	0988841480615830d6e5f7f10beda68ac20df545d48a40f2289296a19c19d4e4	validation
+SRP189075	Gene expression analysis of primary mouse prostate organoid culture with overexpression of FOXA1	mouse	36	0989281b96ee537c17c2d93f3b1039356113d75c2e6a152177026a9d2341e322	validation
+ERP113014	RNASeq: Aryl hydrocarbon receptor governs a transcriptional programme that determines regulatory B cell differentiation and function	mouse	54	098caba1c3a867011d7319c135cf112c12e4bcdb3edc27325376bec747092228	validation
+SRP173622	RNA Seq to identify novel transcripts originating from orphan CGIs	mouse	8	098ecb8382ba789b1c31909dc532b9ebad7a0868c3aa00823163cb34f9ca4847	validation
+SRP173065	RNA sequencing of Met versus non-Met amplified recurrent mouse mammary tumors	mouse	12	0997a5829e0b577ca48bb2a8c33dd2d2f0f5f25ce692b86cf5db5fec71422004	validation
+SRP064129	Role of the Small Subunit Processome in the Maintenance of Pluripotent Stem Cells	mouse	6	09a033614bca16bc88ce68b7934ea954d82a727a8eceeb7d39f8f944c77fe0e7	validation
+SRP059440	Mus musculus breed:c57bl/6 Transcriptome or Gene expression	mouse	8	09a747fde9409b6870781a57c620cbe7a7be698c4d7a8a07e210c808cb4cabca	validation
+ERP016827	Thymic epithelial cells require p53 to support their role in T-cell development and tolerance induction.	mouse	12	09b32527f338d39cfcf372a1465ba96878f92999a537d46d091a7973815bb484	validation
+SRP094934	Mus musculus Transcriptome or Gene expression	mouse	9	09c1360833a44f3076b6f905f113eeb98bf9e85a45345cf46f2c9dee122696f2	validation
+SRP091952	Next Generation Sequencing Facilitates Quantitative Analysis of brain Transcriptome after viral infection with ZIKV (Zika Virus)	mouse	4	09c24d04ea5411e290fd5b1b438577c3293d30ca4ae359adb7a639360be2e6f7	validation
+SRP140561	The IRE1-XBP1 pathway promotes natural killer cell responses against viral infection and cancer by regulation of c-Myc	mouse	18	09c64334ba046c42e4d4071b2fcf901934feb8428efe5c21ffee983489e06477	validation
+SRP070641	RNA-Seq of subcutaneous inguinal white fat of Hlx transgenic mice and littermate controls.	mouse	6	09ca7be3da7fe0e6da789f64ee14971c2e8825171eff4668f2497046cb09c59c	validation
+SRP114789	RNA-sequencing of WT and Asic3-null leukemia-initiating cells (LICs)	mouse	6	09cd8a22c7f002425036d95ec00ca03cb5767c7c04925075089a470d508f9466	validation
+ERP108865	RNA-seq of Mus musculus beta cells to determine the role of the miR-200Zeb1 axis in beta cell tumor development	mouse	22	09d1c5ff0b4bad73599263c0b8c3b3777f57e177416c31ea79b32615a45c9d26	validation
+SRP018510	Let-7 represses Nr6a1 and a mid-gestation developmental program in adult fibroblasts [RNA-seq_siRNA_transfection]	mouse	12	09db1901c8737a63bac3952973947f5e84eb1b6ebfcb95ab966adcc25e3cfb00	validation
+SRP042333	Gene silencing triggers Polycomb Repressive Complex 2 recruitment to CpG islands genome-wide [RNA-seq_differentiation]	mouse	16	09db943efd1afa19650f05b2a77a187dd94546d3fa7a6b86b941953cbaf30797	validation
+SRP045150	Role of miRNAs in acute kidney injury recovery induced by mesenchymal stromal cells and derived extracellular vesicles.	mouse	11	09e23fa0f619462491e2210107a28ad0bf57067fd72e3ead8399dc7258484612	validation
+SRP114498	HIF and HOIL-1L-mediated PKC? degradation stabilizes plasma membrane Na,K-ATPase to protect against hypoxia-induced lung injury	mouse	10	09fa42577fc7581aae5252e4b4ab327a68d4ab3f4e8046c06f7fcbb5177c3cf9	validation
+SRP050387	Role of Tet1 and 5-hydroxymethylcytosine in cocaine action (RNA-Seq)	mouse	6	0a033c4be1b085de6ed962101011aae1c2cadd32d46e8a069a9ad87cb4e60e5f	validation
+ERP024273	p1775 - gene expression in mouse liver	mouse	9	0a0539d05674c44cdb0acb107db746fcf922c7868433e36942e20ca8c3c00d88	validation
+SRP157900	CNS cell-type specific gene profiling of aging P301S tau transgenic mice	mouse	24	0a09d8524aa72565e7cd7ec9f2beda8e3cb028121e23b831cae2ae2eb5724f8a	validation
+SRP055930	Alteration in the transcriptome of the lung during TGFa-induced pulmonary fibrosis	mouse	6	0a0aa2be379530cbda91223503e859068702eb6d973cf1c568a1d474ca0cef11	validation
+SRP035473	RNA-seq analysis of diabetes induced changes in macrophage transcriptome	mouse	4	0a0f143686e59246c9e6eeeee0cd12139265e4b545bf78b0ea63b3cd0338d071	validation
+SRP059758	A-type lamins bind both hetero- and euchromatin, the latter being regulated by lamina-associated polypeptide 2alpha [gene expression]	mouse	4	0a25a9d57cfd3dda8a9bf2fa8d7ffc64f279c706dcecce476fd8827c53798693	validation
+ERP021279	RNA-seq of mouse pancreatic pericytes from wild-type and Tcf7l2-mutated mice	mouse	18	0a494539f09cfa098d060921c7b230f56b9527a593d670fa8a9aa788cd58ecd1	validation
+ERP005430	Transcriptome_of_the_MOE_in_odour_exposed_mice	mouse	36	0a5ce7201ad8f087b2af82d1ba9a36ea173a33d3ede4cbb3125895939ae30699	validation
+SRP021920	RNA-seq in mouse ESC1 cell line with shRNA silencing of Smc1a or Med1	mouse	6	0a5fbb332c663a7c4df976f20311a208d8ab775f7cb618d8604b5eac04b5bfc2	validation
+SRP074174	Invasive and Angiogenic GBM	mouse	8	0a6991f378927b536003ac767dada66c42e4ab34b9863857c6f367c50c85b7be	validation
+SRP077584	Transcriptome comparison of oocytes treated with RNAi against Btg4 or with control siRNAs	mouse	6	0a69d635bf6f805dfbe8d2152d7a9d58ed55cec56f8363e1ba37ac9000d073bc	validation
+SRP075661	Genome-wide comparison of gene expression level between leukemia stem cells in different tissues	mouse	15	0a714e30936b2333ead2fc976fbdf71d82019b3ce3355874daa618ca79ed43f9	validation
+DRP005144	Non-canonical PRC1 orchestrates homeostatic and emergency hematopoiesis and restricts transformation by acting as a rheostat of myeloid differentiation	mouse	40	0a84f36f7d5038adaebe65af848128f633eed7e5c8afa7a2fea8ff5cb92404ac	validation
+SRP118820	A Comparative Analysis of Library Prep Approaches for Sequencing Low Input Translatome Samples	mouse	42	0a8ae582b3bf773c0871f982e65c530f3cb15364d5b7e9eb89f2129ef3a2c1ee	validation
+SRP151325	Pre-marked chromatin and transcription factor co-binding shape the pioneering activity of Foxa2 [RNA-seq low input]	mouse	14	0a9294858c39b6f439b8ec084623f990e900b144797d5ff5475ab2ff8d59fbfe	validation
+SRP107881	Transcriptome profile of wildtype and Ret homozygote null male mouse guts at E10.5	mouse	6	0a949ffb887afddfe3d26430a808278e472cab30a224846f4be11b6a684c29c2	validation
+SRP193839	The intestine harbours functionally distinct tissue-resident and inflammatory Th17 cells	mouse	14	0a9583d78c6757abbd24204ffa5c811fc9c9e34356415e1bf8f1f7d8b95dbe7a	validation
+SRP145845	Genetic analyses reveal the signaling and transcriptional mechanisms of stomach stromal stem cell niches. [RNA-Seq]	mouse	4	0a985f165a7d70d0acd0cd2ffdc48b4a92dcfe3360a5794f11c522e5aeada7ca	validation
+SRP173487	Proteasome dysfunction in alveolar type 2 epithelial cells is associated with acute respiratory distress syndrome	mouse	6	0a9e3fc38913610b06b2828da7ce0f3493464a034a1e7f9bda221be2f26cc1d0	validation
+ERP014612	Epigenetic regulation and transcriptional repression by Tet1 in the early post-implantation mouse embryo.: RNA-Seq	mouse	15	0ab33247aeb3ab9a3633730dbc23a912cc40794222f7537082790429de61dc9b	validation
+SRP077095	Determination of key transcriptional changes in VhlF/FPbrm1F/FKsp-Cre kidney tumors	mouse	36	0ab3530afdeaaa2d76e6902866f5fb7d421aff9d9e1880bab1b71e62a2cfc148	validation
+SRP111111	Decreased expression of a subset of TLR-dependent genes by heme-inducible Spi-C	mouse	4	0ab38330ba99c43d658422dd502bfe8566ef0ca793d82753802f594b69c1db33	validation
+SRP200215	Epigenetic signature of PD-1+ TCF1+ CD8 T cells thatact as resource cells during chronic viral infectionand respond to PD-1 blockade	mouse	6	0ab6ba4ffa351b13c60c44ceb98078b06708911fe1e896e7fd61bf1fa422fe20	validation
+SRP052583	Ezh2 maintains proliferation, transcriptional integrity, and the timing of late differentiation during mouse retina development	mouse	8	0abc78cda97f342d33d47c6fbe4657a6c201c677eab47d64fe68ee4001e30a0f	validation
+SRP066173	Inefficient DNA repair is an aging-related modifier of Parkinson disease	mouse	8	0ac49a16fda4bcdc184273ff767e05b91696192e632eea8b04c3b25b78be61fc	validation
+SRP076273	LTR controls thymic portal endothelial cells for hematopoietic progenitor cell homing and T cell regeneration	mouse	12	0ac6d4be14bb1d04bebc67a49f1f4ce3135a03e3bd05ba345a71b4ba294736db	validation
+SRP127005	Gain of function of the ATXN1-CIC complex drives cerebellar pathology in Spinocerebellar ataxia type 1 (part 2)	mouse	15	0ac7868ebea7e93b387612b0a62bdde5ed8a05d090ca56f56d99ccf7e74fcd77	validation
+SRP110818	Genetic Background-Dependent Role of Egr1 for Eyelid Development	mouse	15	0ac93b96fb110e87747b37c77b65ace3b020a5bbf2bf6a9ee9e6e1834c8237da	validation
+SRP101579	Assesment of Foxg1 targets via RNAseq at E13.5 of mouse cortex	mouse	45	0acbddd407d97bbd47a5af28c8d578397a5855c17504d8e1c037e82ea057bbd7	validation
+SRP052702	mRNA- and RISC-sequencing of mouse hearts overexpressing miR-133a	mouse	19	0acd21a9fbd729f4aeb2c16f53fed8835d43659a441671bc5388a53233eeba49	validation
+SRP230631	Collagen type-V is a danger signal associated with primary graft dysfunction in lung transplantation	mouse	21	0ad57196fa069ad850734b5e5d36bb2fe7103b34bc371f336802a040b333cb97	validation
+SRP179872	RNA-seq wild-type and Cmtm7 knockout TrB-1a	mouse	4	0ae07e2146984195a6c04243e890486c87bb35852f14d83931405466d6836d05	validation
+SRP043274	Allelic imbalance is a prevalent and tissue-specific feature of the mouse transcriptome	mouse	9	0aec364dcd8986420034061e1eea3162138463ecac38e99e4230ffeeecf51f28	validation
+SRP039432	Transcriptome Analysis of Follicular Helper T cells, Central Memory Precursors, and Terminal Effector Th1 Cells from Wild Type and Stat3fl/fl Cd4cre mice	mouse	47	0aefba95c8d3df3559f586f0632c1860162a0d6c5c5be30db3fbb3ff158aa3a5	validation
+SRP101581	Transcriptome of choroid endothelial cells from P5 and P30 mice.	mouse	20	0af447dd14dab76322844f9f33c2ea03f733fdc3a9696e86fccb1ed4a710b3a3	validation
+ERP005901	RNA-Seq of murine total lung RNA samples after AAV6.2-mediated Il13 overexpression	mouse	13	0b128edab75c117c9ef214fb55f2c87521bb69bde1c851f6fd5fd4f2ab36f4c9	validation
+SRP230184	Transcriptome analysis of nave or stimulated WT and TRIM28 KO CD4 T cells (RNA-seq)	mouse	6	0b12dc55ed4413ba50b7d41f242c7882be3e7c2c2cdb1fbd0fc08d31b836501b	validation
+SRP043076	Differential expression analysis for RNA-seq data between cardiac progenitor and uncommitted cells at day 4.75	mouse	12	0b308b2fd368b096f766f52168c9f497d806234bd7bf2c7fa69cdbda5a4b7d0b	validation
+SRP155196	Gene expression profiles of differentiating BMSCs from WT and Irx5 knockout mice during osteoblastogenesis (day 4 post differentiation)	mouse	6	0b3afc35140da4b0241b5eaa502c337adb12aaea22b0d387f0e9b702546a704e	validation
+SRP118939	Transcriptional Responses in Mouse Models of Invasive Pulmonary Aspergillosis	mouse	11	0b51ba2e054b94b6de6b955841cbeef015bc7422efd15c7463ef1ce3e3ddbdd4	validation
+SRP013003	GSE36026: RNA-seq from ENCODE/LICR	mouse	44	0b56e6649148612180315eeade6c3713c1702c825604662a1b9f8ccb5792caec	validation
+SRP173901	TREM2-activating antibodies abrogate the negative pleiotropic effects of the Alzheimer's disease variant TREM2R47H on murine myeloid cell function	mouse	20	0b56efe31555d43cfc963c768d2f40e41212ddd29086ea8b330a4a5d0769dfeb	validation
+SRP218126	RNA-Seq of CircHomer1a shRNA Knockdown vs. scrambled shRNA Control Mouse Orbital Frontal Cortex	mouse	6	0b5871d7e7366f3f657c0e12a76311b88bff6498c984f23c0f99f9347eb28001	validation
+SRP098765	SETDB1 depletion in primed or nave ES cells	mouse	12	0b5ada4ee43bf90b99fc3e4841f1c8ef31a852884d21047f774a0962034b059a	validation
+SRP201993	Systematic identification of cell-cell communication networks in the developing brain	mouse	23	0b6058699b56fb58bdb4ca48e1010f94782486dbd248b56968e28c8013c0aee1	validation
+SRP071732	RNAseq of pre-T cells from control and Zfp36l1, Zfp36l2 double conditional knockout mice.	mouse	12	0b6b6754f2931cfa9d43a714f9006686e952215972d2201eb1ed21fa6cc3da02	validation
+SRP068418	Targeted deletion of circadian clock gene Arntl in the nephron results in dysregulation of diverse metabolic pathways	mouse	12	0b6dfbaf36a7f106bb907fccdfc216434f721ea601177357bb4005df140f3858	validation
+SRP192555	Transcriptome profiling of brown adipocytes treated with BML-260, DMSO or ISO for revealing the BML-260 mechanism	mouse	10	0b70f13592528e255713b9f162abc92f0f5811ab56b49b7e090c4de4a68c59c1	validation
+SRP228539	RNA sequencing of sorted immune cells from WT and CD4Cre-Yapfloxed mice from tumors and tumor-draining lymph nodes	mouse	48	0b7101f388393e00dee5e93a2e577d7a72b28a433d6704f5ced8742ca4e4b134	validation
+SRP149454	Increased lactate secretion by cancer cells sustains non-cell-autonomous adaptive resistance to MET and EGFR targeted therapies.	mouse	4	0b7a0fce3a94cf8a66ac5a3c630957a62184bc0b28b02e2136c612aa51bfe82f	validation
+SRP179502	Effector differentiation potential determined at the level of human CD8+ nave T cell subsets [RNA-Seq]	mouse	18	0b8034da0b7b3642046381a90bff621073b9736e09eafa95e3171186e9ad55a2	validation
+SRP162495	Temporal targeting of tumor microenvironment using hydrogel mediated drug delivery	mouse	15	0b869666ad0a9525e6b937d9de80c59724cda4f7842bd0bdb278d89270ff1f02	validation
+SRP095341	Loss of JNK in Breast Epithelium Accelerates Tumor Formation	mouse	8	0b87d84bb54e3c59fe2b8cff087423e2c11d0f407275ed082bc6b8109116ef28	validation
+SRP173205	Gene expression profiling of CD31+/CD45- cells from normal lung and dissected metastases	mouse	6	0b9a3efb52a49926c4bae20645ec229bd38d528799f56410e39470579b3265cf	validation
+SRP066863	Core pathway mutations induce de-differentiation of murine astrocytes into glioblastoma stem cells that are sensitive to radiation, but resistant to temozolomide (RNA-seq)	mouse	4	0b9c749664dcdb5cb19720b97dce913d06f8b9d6719eb537c11124456a1d2206	validation
+SRP013826	The Transcription Factor T-bet Is Induced by Multiple Pathways and Prevents an Endogenous Th2 Cell Program during Th1 Cell Responses	mouse	4	0ba2c5e28182efcc39f6ae1928f5d59474d0cf560d8df8bdc70014a061e5a89b	validation
+SRP162271	Transcriptome-wide mapping of host mRNA m6A modification to decipher the role of gut microbiome	mouse	46	0badad670469db6eb97589deee01f33034a15adda57bb3b4e4ee83eee2be21bb	validation
+SRP081050	RNA-seq of dexamethasone-treated mouse primary hepatocytes infected with shControl or shSETDB2 adenovirus	mouse	4	0bb46af5f59d2a16eae1418ce711bde8f6b7edd930bb62fef09870188452287b	validation
+SRP194194	WWP2 regulates pathological cardiac fibrosis by modulating SMAD2 signaling	mouse	18	0bc3d8001c67d01f380a4ca91271b9318853c0ef69e4149c54253b63210bfb39	validation
+SRP186951	RNA-sequencing facilitates Quantitative Analysis of Wild Type and Tsg101 Transgenic cardiac transcriptomes	mouse	6	0bc42b55bc2ef59207f6bd4c29ef6ef39dd082f6af22d117bbe4e685d5627d00	validation
+SRP095997	Continuous suppression of Mek1/2 impairs the developmental potential of mouse embryonic stem cells	mouse	8	0bd191d0a9553600ac76d656a13490d942b2df9558fa0a9e5ba852ec36f8ddce	validation
+ERP002348	Transcriptome_of_the_olfactory_system_of_newborn_mice	mouse	12	0beee37f7bc8eb1d3ae649d4ee254d23c49fa013ef050c9928935d0117f9edbf	validation
+SRP090360	Transcriptome changes in mouse livers upon Bmal1 or Nr1d1 knock out and interactome of lnc-Crot by 4C-seq	mouse	20	0bf475704df18495d47e5e0111d672a2d5a434eb8123a3e42442099df42c2421	validation
+SRP173665	A Large CRISPR-Induced Bystander Mutation Causes Immune Dysregulation	mouse	8	0bff7c19d346a4c7c918d909583ca7f0c8d1bae9e7019ea3ce4e9767dc545e87	validation
+SRP111471	LCM-seq of resident NG2 glia reprogrammed to neurons in vivo using the transcription factors Ascl1, Lmx1a and Nurr1 (ALN)	mouse	6	0c08c01fe349da56be86f962d1c76d1ca606c423007d00538122a44883d12b4b	validation
+SRP128104	Nuclear miRNA-mediated gene silencing dependent on Argonaute proteins is required for embryonic stem cell differentiation [6_chr_seq]	mouse	5	0c172f514952b52b3fc8f5a7ee4c958bd4127225533617e6c0bb1e6ce5cad508	validation
+SRP076926	Analysis of kidney macrophages'' gene expression at steady state	mouse	6	0c1fe65877e55a3165f553eef3e89c8f42b2aa05bd99376f0ee409913c505ffa	validation
+SRP185747	Genome-wide characterisation of replication and transcription changed induced by G4-stabilisation with PhenDC3	mouse	6	0c2905b8a70608a9fbfa3e1099d257f35485f7759cfbc586ffa12d4c2980885b	validation
+SRP127523	Pathway analysis of RNA sequencing of various stages of myodifferentiation identifies conditions favoring type I and type II fibers, and highlights increased efficiency of combined differentiation	mouse	14	0c3576e507f366265dc101fd781a3cbf2bb4ea85d098f1b62d9f6229d54c0820	validation

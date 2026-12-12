@@ -1,0 +1,65 @@
+run_accession	sample_title	fastq_ftp	fastq_bytes	fastq_md5
+SRR10721623	human K562 rescued KO control-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/023/SRR10721623/SRR10721623.fastq.gz	975704300	885dd50812452c232799a59954dfbbdb
+SRR10721633	human K562 rescued ETO2 full length without HHR (D2)-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/033/SRR10721633/SRR10721633.fastq.gz	1240409300	0321e735076db8ee2f5c411bf0e639a1
+SRR10721648	FACS-sorted fetal liver Eto2 mut-2-S1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/048/SRR10721648/SRR10721648.fastq.gz	404373695	af9b22b6cccd0d43e5aef8dec171ee10
+SRR10721663	FACS-sorted fetal liver wt-2-S2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/063/SRR10721663/SRR10721663.fastq.gz	309248606	5072f582660d5e08c839c7dab352c6c9
+SRR10721674	fetal liver Eto2 mut-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/074/SRR10721674/SRR10721674.fastq.gz	360482241	4b0ac00c69b0fd107541e5efa88f2ca9
+SRR10721675	fetal liver Eto2 mut-4	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/075/SRR10721675/SRR10721675.fastq.gz	929798824	8d2e93d74404c7742cab9dbb00e7a666
+SRR10721616	human K562 Control-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/016/SRR10721616/SRR10721616.fastq.gz	1106979465	12048405f952e06ac1e3edb9fa9a9f90
+SRR10721617	human K562 ETO2 KO-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/017/SRR10721617/SRR10721617.fastq.gz	2024396989	abaa2e1ddabadefb7b010dccf54bb90c
+SRR10721620	human K562 rescued WT control-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/020/SRR10721620/SRR10721620.fastq.gz	1284104701	9386dd1fbbe18aac6760249299c258da
+SRR10721624	human K562 rescued KO control-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/024/SRR10721624/SRR10721624.fastq.gz	1153361690	ea9f09236c84630e99af16853ef919eb
+SRR10721629	human K562 rescued ETO2 full length without TAF110 (D1)-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/029/SRR10721629/SRR10721629.fastq.gz	1679295569	2cd47146bacf62fc9b1019d424f65ac5
+SRR10721634	human K562 rescued ETO2 full length without HHR (D2)-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/034/SRR10721634/SRR10721634.fastq.gz	1045033155	5bfdb4af25d5c497881d11dbac3a8142
+SRR10721653	FACS-sorted fetal liver wt-1-S0 low	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/053/SRR10721653/SRR10721653.fastq.gz	325430567	15bc05fc78ea4188c98ee93b430af81f
+SRR10721659	FACS-sorted fetal liver wt-2-S3-C	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/059/SRR10721659/SRR10721659.fastq.gz	97745435	2936388ea498190d3f3d21c959242030
+SRR10721625	human K562 rescued KO control-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/025/SRR10721625/SRR10721625.fastq.gz	1430743399	1ec3d20128889b71120f1328ceb1a675
+SRR10721626	human K562 rescued ETO2 full length-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/026/SRR10721626/SRR10721626.fastq.gz	1118083286	1f396a06df814ad62fe5a36b97ca7fe7
+SRR10721630	human K562 rescued ETO2 full length without TAF110 (D1)-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/030/SRR10721630/SRR10721630.fastq.gz	1655163647	08ee781d95262dd792c2d6edcde22a32
+SRR10721638	FACS-sorted fetal liver Eto2 mut-1-S3-C	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/038/SRR10721638/SRR10721638.fastq.gz	128126188	d8ea9536c4e43c680b095839527c6ba3
+SRR10721640	FACS-sorted fetal liver Eto2 mut-1-S0 med	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/040/SRR10721640/SRR10721640.fastq.gz	6690930486	22f253dfa40dffec67a082072a1dabce
+SRR10721644	FACS-sorted fetal liver Eto2 mut-1-S3-m	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/044/SRR10721644/SRR10721644.fastq.gz	4577641859	e47c13d58b31ec93e0991262db5e3702
+SRR10721647	FACS-sorted fetal liver Eto2 mut-2-S0 med	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/047/SRR10721647/SRR10721647.fastq.gz	541579602	33481a6d480068cbe27a5bb3d69c47dd
+SRR10721650	FACS-sorted fetal liver Eto2 mut-2-S4/S5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/050/SRR10721650/SRR10721650.fastq.gz	139400863	d10d312d1b2d86b0525bae69ee6bad56
+SRR10721651	FACS-sorted fetal liver Eto2 mut-2-S3-m	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/051/SRR10721651/SRR10721651.fastq.gz	348713179	78eca8e65fbf19606198f0b130904931
+SRR10721654	FACS-sorted fetal liver wt-1-S0 med	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/054/SRR10721654/SRR10721654.fastq.gz	105561424	7a21c8eee8465221c68a80d776c41962
+SRR10721664	FACS-sorted fetal liver wt-2-S4/S5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/064/SRR10721664/SRR10721664.fastq.gz	372700261	168cad8de718abf4a57dc137ec0f0819
+SRR10721667	fetal liver wt-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/067/SRR10721667/SRR10721667.fastq.gz	972137437	cd75ae81b235264232f2edc0d62f1a68
+SRR10721669	fetal liver wt-4	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/069/SRR10721669/SRR10721669.fastq.gz	1568491681	104e16c23ada66eebd74aadce9e4a8e1
+SRR10721671	fetal liver wt-6	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/071/SRR10721671/SRR10721671.fastq.gz	662483355	e1bd9e5e8c5402b5bc457558be47394d
+SRR10721673	fetal liver Eto2 mut-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/073/SRR10721673/SRR10721673.fastq.gz	922184968	57e85ccd71ba73f3656efc25763733c3
+SRR10721615	human K562 Control-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/015/SRR10721615/SRR10721615.fastq.gz	1442645592	036a7a43b30e3d7bc28cb0c83c9389b0
+SRR10721621	human K562 rescued WT control-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/021/SRR10721621/SRR10721621.fastq.gz	1395759634	04e6c366723fba6152b5a9662d2f29f6
+SRR10721631	human K562 rescued ETO2 full length without TAF110 (D1)-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/031/SRR10721631/SRR10721631.fastq.gz	1230560119	e9bd6843484deec0a492f0d49f954ea9
+SRR10721636	human K562 rescued ETO2 full length without ZF (D4)-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/036/SRR10721636/SRR10721636.fastq.gz	1228546952	fe61129c5642893a8c5e4ea75c983a1b
+SRR10721639	FACS-sorted fetal liver Eto2 mut-1-S0 low	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/039/SRR10721639/SRR10721639.fastq.gz	120332803	a59864d467858f9d4d22b17fe16e5d66
+SRR10721643	FACS-sorted fetal liver Eto2 mut-1-S4/S5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/043/SRR10721643/SRR10721643.fastq.gz	486959003	01aff6f82e6c0ae4362da1d4ad7080e2
+SRR10721649	FACS-sorted fetal liver Eto2 mut-2-S2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/049/SRR10721649/SRR10721649.fastq.gz	407392672	ec5081a6927dc016c1801474bedd3dc0
+SRR10721652	FACS-sorted fetal liver wt-1-S3-C	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/052/SRR10721652/SRR10721652.fastq.gz	174353914	a4f9804c0230e62dd62164da48a41ead
+SRR10721655	FACS-sorted fetal liver wt-1-S1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/055/SRR10721655/SRR10721655.fastq.gz	698851010	a8bf2ae0c5fa9b3fdc18c848a8ba9a1f
+SRR10721656	FACS-sorted fetal liver wt-1-S2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/056/SRR10721656/SRR10721656.fastq.gz	842649136	7b00973e1d3eacc2128bc7793732eef6
+SRR10721657	FACS-sorted fetal liver wt-1-S4/S5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/057/SRR10721657/SRR10721657.fastq.gz	1353500886	ec58aab1801edb97823576d7c5fcfb83
+SRR10721660	FACS-sorted fetal liver wt-2-S0 low	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/060/SRR10721660/SRR10721660.fastq.gz	502879620	1341f8a8855882a7afb3927947d820e1
+SRR10721666	fetal liver wt-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/066/SRR10721666/SRR10721666.fastq.gz	1578670165	b47b1d7ab9ee3dfe240004adb375472b
+SRR10721668	fetal liver wt-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/068/SRR10721668/SRR10721668.fastq.gz	887696481	2d7984f00cee560e52d3566ab7f8c839
+SRR10721670	fetal liver wt-5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/070/SRR10721670/SRR10721670.fastq.gz	1004445551	d52df277f9b08f6327161b375e5d5d32
+SRR10721676	fetal liver Eto2 mut-5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/076/SRR10721676/SRR10721676.fastq.gz	992021669	9622986a38a003e5123ce4c3df4bffe8
+SRR10721677	fetal liver Eto2 mut-6	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/077/SRR10721677/SRR10721677.fastq.gz	672898358	7a37973c156ce7a207f979fedb9a3c66
+SRR10721614	human K562 Control-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/014/SRR10721614/SRR10721614.fastq.gz	2880385358	ef98f4ac73225f597177d5179cee183e
+SRR10721618	human K562 ETO2 KO-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/018/SRR10721618/SRR10721618.fastq.gz	1732860194	96ab485c096e23128fb491465d8084c7
+SRR10721619	human K562 ETO2 KO-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/019/SRR10721619/SRR10721619.fastq.gz	2050321851	0b10904427aaaac6c6c9d74c7ab0dd37
+SRR10721622	human K562 rescued WT control-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/022/SRR10721622/SRR10721622.fastq.gz	1278100794	23c7599fad35ebccf9a6019033352145
+SRR10721627	human K562 rescued ETO2 full length-2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/027/SRR10721627/SRR10721627.fastq.gz	954610503	d19c0b133d84d955f10632a7212bce09
+SRR10721628	human K562 rescued ETO2 full length-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/028/SRR10721628/SRR10721628.fastq.gz	1301609629	520ba18eb7dcc623bae6b123015cfa7d
+SRR10721632	human K562 rescued ETO2 full length without HHR (D2)-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/032/SRR10721632/SRR10721632.fastq.gz	1209703583	b6764a1768d16fa9691f415188c6bc5f
+SRR10721635	human K562 rescued ETO2 full length without ZF (D4)-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/035/SRR10721635/SRR10721635.fastq.gz	1574780523	a7ade3834eecaa700764ec37f3cd50dd
+SRR10721637	human K562 rescued ETO2 full length without ZF (D4)-3	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/037/SRR10721637/SRR10721637.fastq.gz	845511729	38c6fa1e076fd653dcc0d5d409d0b36a
+SRR10721641	FACS-sorted fetal liver Eto2 mut-1-S1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/041/SRR10721641/SRR10721641.fastq.gz	1067834003	1c1c4dca6109e7c13568f47182aa21ba
+SRR10721642	FACS-sorted fetal liver Eto2 mut-1-S2	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/042/SRR10721642/SRR10721642.fastq.gz	3342910069	fb596b2608dbb37d23dec2fd1f04b82b
+SRR10721645	FACS-sorted etal liver Eto2 mut-2-S3-C	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/045/SRR10721645/SRR10721645.fastq.gz	345647995	f84c3728e1ae2ce4d6427d800b0e790c
+SRR10721646	FACS-sorted fetal liver Eto2 mut-2-S0 low	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/046/SRR10721646/SRR10721646.fastq.gz	460279540	2a69f6ce494372c9aef61e1c27716d3a
+SRR10721658	FACS-sorted fetal liver wt-1-S3-m	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/058/SRR10721658/SRR10721658.fastq.gz	884259122	a248266756a794ee651c6b2789cdbad8
+SRR10721661	FACS-sorted fetal liver wt-2-S0 med	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/061/SRR10721661/SRR10721661.fastq.gz	559242217	7300f77b3f5d7ce3ad409a6af32c22e8
+SRR10721662	FACS-sorted fetal liver wt-2-S1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/062/SRR10721662/SRR10721662.fastq.gz	598370608	3244211314ccedf78ee919040dca4e3d
+SRR10721665	FACS-sorted fetal liver wt-2-S3-m	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/065/SRR10721665/SRR10721665.fastq.gz	548735404	aa62ef7c9e4e71173c877e325a8e578f
+SRR10721672	fetal liver Eto2 mut-1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/072/SRR10721672/SRR10721672.fastq.gz	677098513	8c64b692af6d28600932bc056fbba08a

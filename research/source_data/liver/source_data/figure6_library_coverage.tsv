@@ -1,0 +1,75 @@
+series	sample	day	C	C2	D	D2	C_far	D_far	passes
+Cardoso-Moreira	2496sTS.Mouse.Liver.10.5.Male	10.5	13	84	2	7	97	9	False
+Cardoso-Moreira	2583sTS.Mouse.Liver.10.5.Female	10.5	17	79	0	16	96	16	False
+Cardoso-Moreira	2648sTS.Mouse.Liver.10.5.Female	10.5	35	260	1	23	295	24	True
+Cardoso-Moreira	3461sTS.Mouse.Liver.10.5.Female	10.5	66	296	1	33	362	34	True
+Cardoso-Moreira	2623sTS.Mouse.Liver.11.5.Male	11.5	58	301	0	37	359	37	True
+Cardoso-Moreira	2626sTS.Mouse.Liver.11.5.Male	11.5	22	98	1	21	120	22	True
+Cardoso-Moreira	2943sTS.Mouse.Liver.11.5.Male	11.5	20	110	0	20	130	20	True
+Cardoso-Moreira	3034sTS.Mouse.Liver.11.5.Male	11.5	57	300	0	25	357	25	True
+Cardoso-Moreira	5603sTS.Mouse.Liver.11.5.Female	11.5	43	258	0	26	301	26	True
+Cardoso-Moreira	3037sTS.Mouse.Liver.12.5.Male	12.5	15	88	0	11	103	11	False
+Cardoso-Moreira	3039sTS.Mouse.Liver.12.5.Female	12.5	77	328	3	38	405	41	True
+Cardoso-Moreira	3042sTS.Mouse.Liver.12.5.Male	12.5	21	164	0	28	185	28	True
+Cardoso-Moreira	3044sTS.Mouse.Liver.12.5.Female	12.5	21	146	2	16	167	18	False
+Cardoso-Moreira	2816sTS.Mouse.Liver.13.5.Female	13.5	58	233	0	34	291	34	True
+Cardoso-Moreira	2832sTS.Mouse.Liver.13.5.Female	13.5	32	159	0	22	191	22	True
+Cardoso-Moreira	2840sTS.Mouse.Liver.13.5.Male	13.5	19	99	1	11	118	12	False
+Cardoso-Moreira	3916sTS.Mouse.Liver.13.5.Male	13.5	19	110	0	18	129	18	False
+Cardoso-Moreira	3921sTS.Mouse.Liver.13.5.Male	13.5	10	87	0	7	97	7	False
+Cardoso-Moreira	2225sTS.Mouse.Liver.14.5.Male	14.5	21	91	0	21	112	21	True
+Cardoso-Moreira	2229sTS.Mouse.Liver.14.5.Female	14.5	16	59	0	13	75	13	False
+Cardoso-Moreira	2239sTS.Mouse.Liver.14.5.Male	14.5	35	113	3	20	148	23	True
+Cardoso-Moreira	2245sTS.Mouse.Liver.14.5.Female	14.5	26	102	0	18	128	18	False
+Cardoso-Moreira	2188sTS.Mouse.Liver.15.5.Male	15.5	14	132	1	14	146	15	False
+Cardoso-Moreira	2192sTS.Mouse.Liver.15.5.Female	15.5	29	132	3	22	161	25	True
+Cardoso-Moreira	2196sTS.Mouse.Liver.15.5.Male	15.5	22	97	1	16	119	17	False
+Cardoso-Moreira	2219sTS.Mouse.Liver.15.5.Female	15.5	8	48	0	5	56	5	False
+Cardoso-Moreira	2256sTS.Mouse.Liver.16.5.Female	16.5	17	59	0	9	76	9	False
+Cardoso-Moreira	2272sTS.Mouse.Liver.16.5.Male	16.5	26	96	0	16	122	16	False
+Cardoso-Moreira	2275sTS.Mouse.Liver.16.5.Female	16.5	24	72	0	7	96	7	False
+Cardoso-Moreira	2279sTS.Mouse.Liver.16.5.Male	16.5	3	28	1	2	31	3	False
+Cardoso-Moreira	2118sTS.Mouse.Liver.17.5.Male	17.5	4	22	0	3	26	3	False
+Cardoso-Moreira	2222sTS.Mouse.Liver.17.5.Female	17.5	18	66	0	9	84	9	False
+Cardoso-Moreira	2281sTS.Mouse.Liver.17.5.Female	17.5	5	47	0	3	52	3	False
+Cardoso-Moreira	2284sTS.Mouse.Liver.17.5.Male	17.5	13	71	1	8	84	9	False
+Cardoso-Moreira	2309sTS.Mouse.Liver.18.5.Male	18.5	6	21	0	2	27	2	False
+Cardoso-Moreira	2315sTS.Mouse.Liver.18.5.Female	18.5	4	21	0	1	25	1	False
+Cardoso-Moreira	2319sTS.Mouse.Liver.18.5.Male	18.5	9	18	0	4	27	4	False
+Cardoso-Moreira	2325sTS.Mouse.Liver.18.5.Female	18.5	2	12	0	3	14	3	False
+ENCODE B6NCrl	ENCBS522YOW	11.5	39	258	0	13	297	13	False
+ENCODE B6NCrl	ENCBS746POP	11.5	45	280	2	19	325	21	True
+ENCODE B6NCrl	ENCBS236ISK	12.5	49	292	0	9	341	9	False
+ENCODE B6NCrl	ENCBS479VPX	12.5	32	265	1	15	297	16	False
+ENCODE B6NCrl	ENCBS146FGW	13.5	63	284	3	20	347	23	True
+ENCODE B6NCrl	ENCBS373XWZ	13.5	57	272	2	19	329	21	True
+ENCODE B6NCrl	ENCBS237YNZ	14.5	47	190	1	12	237	13	False
+ENCODE B6NCrl	ENCBS314UPI	14.5	36	194	2	24	230	26	True
+ENCODE B6NCrl	ENCBS734ENZ	15.5	61	287	2	17	348	19	False
+ENCODE B6NCrl	ENCBS966PAM	15.5	62	342	4	28	404	32	True
+ENCODE B6NCrl	ENCBS236CDJ	16.5	73	355	3	25	428	28	True
+ENCODE B6NCrl	ENCBS279BWR	16.5	75	317	3	20	392	23	True
+ENCODE C57BL/6J	ENCBS280ENC	14.0	627	3090	39	197	3717	236	True
+ENCODE C57BL/6J	ENCBS281ENC	14.0	969	5188	35	419	6157	454	True
+ENCODE C57BL/6J	ENCBS284ENC	14.5	824	3949	30	290	4773	320	True
+ENCODE C57BL/6J	ENCBS285ENC	14.5	803	3546	52	301	4349	353	True
+ENCODE C57BL/6J	ENCBS282ENC	18.0	123	769	8	65	892	73	True
+ENCODE C57BL/6J	ENCBS283ENC	18.0	169	848	3	42	1017	45	True
+Sorted DLK+	GSM2396070	10.5	337	1708	14	126	2045	140	True
+Sorted DLK+	GSM2396071	10.5	345	1670	13	121	2015	134	True
+Sorted DLK+	GSM2396072	11.5	247	1095	16	132	1342	148	True
+Sorted DLK+	GSM2396073	11.5	470	2149	17	152	2619	169	True
+Sorted DLK+	GSM2396074	12.5	594	2841	19	222	3435	241	True
+Sorted DLK+	GSM2396075	12.5	509	2248	33	185	2757	218	True
+Sorted DLK+	GSM2396076	13.5	945	4802	28	291	5747	319	True
+Sorted DLK+	GSM2396077	13.5	932	3988	36	369	4920	405	True
+Sorted DLK+	GSM2396078	14.5	341	1701	30	229	2042	259	True
+Sorted DLK+	GSM2396079	14.5	432	1976	29	169	2408	198	True
+Sorted DLK+	GSM2396080	15.5	389	1715	17	186	2104	203	True
+Sorted DLK+	GSM2396081	15.5	392	1706	19	140	2098	159	True
+Sorted DLK+	GSM2396082	16.5	359	1619	19	120	1978	139	True
+Sorted DLK+	GSM2396083	16.5	342	1486	30	133	1828	163	True
+Sorted DLK+	GSM2396084	17.5	79	370	3	57	449	60	True
+Sorted DLK+	GSM2396085	17.5	83	495	6	32	578	38	True
+Sorted DLK+	GSM2396086	18.5	26	99	2	16	125	18	False
+Sorted DLK+	GSM2396087	18.5	21	101	5	5	122	10	False

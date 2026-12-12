@@ -1,0 +1,45 @@
+series	day	passing	assayed
+ENCODE B6NCrl	10.5	0	0
+ENCODE B6NCrl	11.5	1	2
+ENCODE B6NCrl	12.5	0	2
+ENCODE B6NCrl	13.5	2	2
+ENCODE B6NCrl	14.0	0	0
+ENCODE B6NCrl	14.5	1	2
+ENCODE B6NCrl	15.5	1	2
+ENCODE B6NCrl	16.5	2	2
+ENCODE B6NCrl	17.5	0	0
+ENCODE B6NCrl	18.0	0	0
+ENCODE B6NCrl	18.5	0	0
+ENCODE C57BL/6J	10.5	0	0
+ENCODE C57BL/6J	11.5	0	0
+ENCODE C57BL/6J	12.5	0	0
+ENCODE C57BL/6J	13.5	0	0
+ENCODE C57BL/6J	14.0	2	2
+ENCODE C57BL/6J	14.5	2	2
+ENCODE C57BL/6J	15.5	0	0
+ENCODE C57BL/6J	16.5	0	0
+ENCODE C57BL/6J	17.5	0	0
+ENCODE C57BL/6J	18.0	2	2
+ENCODE C57BL/6J	18.5	0	0
+Cardoso-Moreira	10.5	2	4
+Cardoso-Moreira	11.5	5	5
+Cardoso-Moreira	12.5	2	4
+Cardoso-Moreira	13.5	2	5
+Cardoso-Moreira	14.0	0	0
+Cardoso-Moreira	14.5	2	4
+Cardoso-Moreira	15.5	1	4
+Cardoso-Moreira	16.5	0	4
+Cardoso-Moreira	17.5	0	4
+Cardoso-Moreira	18.0	0	0
+Cardoso-Moreira	18.5	0	4
+Sorted DLK+	10.5	2	2
+Sorted DLK+	11.5	2	2
+Sorted DLK+	12.5	2	2
+Sorted DLK+	13.5	2	2
+Sorted DLK+	14.0	0	0
+Sorted DLK+	14.5	2	2
+Sorted DLK+	15.5	2	2
+Sorted DLK+	16.5	2	2
+Sorted DLK+	17.5	2	2
+Sorted DLK+	18.0	0	0
+Sorted DLK+	18.5	0	2
